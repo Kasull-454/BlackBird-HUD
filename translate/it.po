@@ -1,0 +1,1913 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: org.moissanite.blackbird.hud\n"
+"Language: it\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "General"
+msgstr "Generale"
+
+msgid "Tiles"
+msgstr "Riquadri"
+
+msgid "System Tray"
+msgstr "Vassoio di sistema"
+
+msgctxt "Settings page"
+msgid "Weather: Locations"
+msgstr "Meteo: località"
+
+msgctxt "Settings page"
+msgid "Weather: Units"
+msgstr "Meteo: unità"
+
+msgctxt "Battery charge, e.g. 80%"
+msgid "%1%"
+msgstr "%1%"
+
+msgctxt "Time until the battery is full"
+msgid "%1 until full"
+msgstr "%1 alla carica completa"
+
+msgctxt "Battery time left"
+msgid "%1 remaining"
+msgstr "%1 rimanenti"
+
+msgid "Plugged in, charging"
+msgstr "Collegato, in carica"
+
+msgid "Plugged in, fully charged"
+msgstr "Collegato, carica completa"
+
+msgid "Plugged in, not charging"
+msgstr "Collegato, non in carica"
+
+msgid "On battery"
+msgstr "A batteria"
+
+msgid "Panel icon:"
+msgstr "Icona del pannello:"
+
+msgid "Shown when all panel indicators are hidden or unavailable"
+msgstr "Mostrata quando tutti gli indicatori del pannello sono nascosti o non disponibili"
+
+msgid "Panel indicators:"
+msgstr "Indicatori nel pannello:"
+
+msgid "Network"
+msgstr "Rete"
+
+msgid "Volume (scroll to change it)"
+msgstr "Volume (scorri per cambiarlo)"
+
+msgid "Battery"
+msgstr "Batteria"
+
+msgid "Media, while playing or paused"
+msgstr "Multimedia, durante la riproduzione o in pausa"
+
+msgid "Notifications, while unread or Do Not Disturb is on"
+msgstr "Notifiche, se non lette o con Non disturbare attivo"
+
+msgid "Show:"
+msgstr "Mostra:"
+
+msgid "Weather, above the tiles"
+msgstr "Meteo, sopra i riquadri"
+
+msgid "Volume and brightness sliders"
+msgstr "Cursori di volume e luminosità"
+
+msgid "Media player"
+msgstr "Lettore multimediale"
+
+msgid "Removable devices, while plugged in"
+msgstr "Dispositivi rimovibili, quando collegati"
+
+msgid "Print queue, while printing"
+msgstr "Coda di stampa, durante la stampa"
+
+msgid "Tabs:"
+msgstr "Schede:"
+
+msgid "Notifications"
+msgstr "Notifiche"
+
+msgid "Header shows:"
+msgstr "L'intestazione mostra:"
+
+msgid "Battery (on laptops)"
+msgstr "Batteria (sui portatili)"
+
+msgid "CPU and RAM usage"
+msgstr "Uso di CPU e RAM"
+
+msgid "GPU and VRAM usage"
+msgstr "Uso di GPU e VRAM"
+
+msgid "CPU, RAM, GPU and VRAM, as text"
+msgstr "CPU, RAM, GPU e VRAM, solo testo"
+
+msgid "Nothing"
+msgstr "Niente"
+
+msgid "Profile picture and name, next to the buttons"
+msgstr "Immagine del profilo e nome, accanto ai pulsanti"
+
+msgid "Header height:"
+msgstr "Altezza dell'intestazione:"
+
+msgctxt "Header height"
+msgid "Default"
+msgstr "Predefinita"
+
+msgctxt "Header height"
+msgid "Thin"
+msgstr "Sottile"
+
+msgid "Header buttons:"
+msgstr "Pulsanti dell'intestazione:"
+
+msgctxt "Header button size"
+msgid "Default"
+msgstr "Predefiniti"
+
+msgctxt "Header button size"
+msgid "Large"
+msgstr "Grandi"
+
+msgid "Animations:"
+msgstr "Animazioni:"
+
+msgid "Squeeze tiles when clicked"
+msgstr "Comprimi i riquadri al clic"
+
+msgid "Wi-Fi"
+msgstr "Wi-Fi"
+
+msgid "Bluetooth"
+msgstr "Bluetooth"
+
+msgid "Night Light"
+msgstr "Luce notturna"
+
+msgid "Do Not Disturb"
+msgstr "Non disturbare"
+
+msgid "Airplane Mode"
+msgstr "Modalità aereo"
+
+msgid "Power Mode"
+msgstr "Modalità energetica"
+
+msgid "Microphone"
+msgstr "Microfono"
+
+msgid "KDE Connect"
+msgstr "KDE Connect"
+
+msgid "Caffeine"
+msgstr "Caffeina"
+
+msgid "Dark Mode"
+msgstr "Modalità scura"
+
+msgid "Clipboard"
+msgstr "Appunti"
+
+msgid "Color Picker"
+msgstr "Selettore colore"
+
+msgid "Screenshot"
+msgstr "Schermata"
+
+msgid "Hotspot"
+msgstr "Hotspot"
+
+msgid "VPN"
+msgstr "VPN"
+
+msgid "Matugen"
+msgstr "Matugen"
+
+msgid "Custom tile"
+msgstr "Riquadro personalizzato"
+
+msgctxt "Tile width"
+msgid "Default"
+msgstr "Predefinita"
+
+msgctxt "Tile width: a quarter of a row"
+msgid "¼ row"
+msgstr "¼ di riga"
+
+msgctxt "Tile width: a third of a row"
+msgid "⅓ row"
+msgstr "⅓ di riga"
+
+msgctxt "Tile width: half a row"
+msgid "½ row"
+msgstr "½ riga"
+
+msgctxt "Tile width: the whole row"
+msgid "Full row"
+msgstr "Riga intera"
+
+msgid "4 per row (icon and name)"
+msgstr "4 per riga (icona e nome)"
+
+msgid "3 per row"
+msgstr "3 per riga"
+
+msgid "2 per row"
+msgstr "2 per riga"
+
+msgid "1 per row (wide)"
+msgstr "1 per riga (largo)"
+
+msgid "Default tile width:"
+msgstr "Larghezza predefinita:"
+
+msgid "Tiles that are on:"
+msgstr "Riquadri attivi:"
+
+msgid "Pressed, like any Plasma button"
+msgstr "Premuti, come ogni pulsante di Plasma"
+
+msgid "Filled with the highlight colour"
+msgstr "Riempiti col colore di evidenziazione"
+
+msgid "Tiles:"
+msgstr "Riquadri:"
+
+msgid "Width of %1"
+msgstr "Larghezza di %1"
+
+msgid "Move up"
+msgstr "Sposta su"
+
+msgid "Move down"
+msgstr "Sposta giù"
+
+msgid "Edit this custom tile"
+msgstr "Modifica questo riquadro personalizzato"
+
+msgid "Delete this custom tile"
+msgstr "Elimina questo riquadro personalizzato"
+
+msgid "Add Custom Tile"
+msgstr "Aggiungi riquadro personalizzato"
+
+msgid "Tiles wrap to the next row when they don't fit. Tiles for hardware this computer doesn't have (for example Wi-Fi on a desktop) hide themselves."
+msgstr "I riquadri che non ci stanno vanno a capo. I riquadri per hardware che questo computer non ha (per esempio il Wi-Fi su un fisso) si nascondono da soli."
+
+msgid "Check every (seconds):"
+msgstr "Controlla ogni (secondi):"
+
+msgid "List the devices that are offline too"
+msgstr "Elenca anche i dispositivi offline"
+
+msgid "Demo: made-up devices, without using Tailscale"
+msgstr "Demo: dispositivi inventati, senza usare Tailscale"
+
+msgid "Name and icon:"
+msgstr "Nome e icona:"
+
+msgid "Choose an icon"
+msgstr "Scegli un'icona"
+
+msgid "ON command:"
+msgstr "Comando ON:"
+
+msgctxt "Example command"
+msgid "e.g. systemctl --user start syncthing"
+msgstr "es. systemctl --user start syncthing"
+
+msgid "OFF command:"
+msgstr "Comando OFF:"
+
+msgctxt "Example command"
+msgid "e.g. systemctl --user stop syncthing"
+msgstr "es. systemctl --user stop syncthing"
+
+msgid "Status command:"
+msgstr "Comando di stato:"
+
+msgctxt "Example command"
+msgid "Optional, e.g. systemctl --user is-active syncthing"
+msgstr "Facoltativo, es. systemctl --user is-active syncthing"
+
+msgid "ON and OFF commands make the tile a toggle; only an ON command makes it a button. Commands run with sh, so pipes and && work. A status command tells the tile whether it is on: exit code 0 means on. Without one, the tile remembers the state you last set. Commands that keep running (a server, a program) should be started with something that returns, like systemctl --user start or setsid -f."
+msgstr "Con un comando ON e uno OFF il riquadro è un interruttore; con il solo comando ON è un pulsante. I comandi vengono eseguiti con sh, quindi pipe e && funzionano. Il comando di stato dice al riquadro se è attivo: codice di uscita 0 significa attivo. Senza, il riquadro ricorda l'ultimo stato impostato. I comandi che restano in esecuzione (un server, un programma) vanno avviati con qualcosa che ritorna subito, come systemctl --user start o setsid -f."
+
+msgid "Custom tiles' commands run as you, with your permissions. Only use commands you understand and trust."
+msgstr "I comandi dei riquadri personalizzati vengono eseguiti come te, con i tuoi permessi. Usa solo comandi che capisci e di cui ti fidi."
+
+msgid "Networks"
+msgstr "Reti"
+
+msgid "Wi-Fi tile"
+msgstr "riquadro Wi-Fi"
+
+msgid "Bluetooth tile"
+msgstr "riquadro Bluetooth"
+
+msgid "Audio Volume"
+msgstr "Volume audio"
+
+msgid "Volume slider or mixer"
+msgstr "cursore del volume o mixer"
+
+msgid "Brightness and Color"
+msgstr "Luminosità e colore"
+
+msgid "Brightness sliders"
+msgstr "cursori della luminosità"
+
+msgid "Media Player"
+msgstr "Lettore multimediale"
+
+msgid "Tailscale (widget by Sébastien Celles)"
+msgstr "Tailscale (widget di Sébastien Celles)"
+
+msgid "Tailscale tile"
+msgstr "riquadro Tailscale"
+
+msgid "KDE Connect tile"
+msgstr "riquadro KDE Connect"
+
+msgid "Disks & Devices"
+msgstr "Dischi e dispositivi"
+
+msgid "Removable devices"
+msgstr "Dispositivi rimovibili"
+
+msgid "Printers"
+msgstr "Stampanti"
+
+msgid "Print queue"
+msgstr "Coda di stampa"
+
+msgid "System tray:"
+msgstr "Vassoio di sistema:"
+
+msgid "Turn off the entries that BlackBird HUD's controls replace"
+msgstr "Disattiva le voci sostituite dai controlli di BlackBird HUD"
+
+msgid "When a control is on in BlackBird HUD, its system tray entry is turned off. Turn off the control, or this option, and the entry comes back. Entries you turned off yourself stay off. Before removing this widget, turn this option off so the entries come back."
+msgstr "Quando un controllo è attivo in BlackBird HUD, la sua voce nel vassoio di sistema viene disattivata. Se disattivi il controllo, o questa opzione, la voce ritorna. Le voci che hai disattivato tu restano disattivate. Prima di rimuovere questo widget, disattiva questa opzione per far tornare le voci."
+
+msgid "Entries BlackBird HUD may turn off:"
+msgstr "Voci che BlackBird HUD può disattivare:"
+
+msgctxt "System tray entry ← the BlackBird HUD control that replaces it"
+msgid "%1 ← %2"
+msgstr "%1 ← %2"
+
+msgid "Notifications and Clipboard always stay on: the first shows the notification popups, the second keeps the clipboard history that BlackBird HUD uses too."
+msgstr "Notifiche e Appunti restano sempre attivi: il primo mostra gli avvisi a comparsa, il secondo conserva la cronologia degli appunti, usata anche da BlackBird HUD."
+
+msgctxt "A percentage, in the header's ring"
+msgid "%1%"
+msgstr "%1%"
+
+msgctxt "@label percent"
+msgid "%1%"
+msgstr "%1%"
+
+msgctxt "@info:status"
+msgid "Unable to read CPU details"
+msgstr "Impossibile leggere i dettagli della CPU"
+
+msgctxt "@info:status"
+msgid "Unexpected CPU detail format"
+msgstr "Formato dei dettagli della CPU inatteso"
+
+msgctxt "@label"
+msgid "Details"
+msgstr "Dettagli"
+
+msgctxt "@label"
+msgid "User"
+msgstr "Utente"
+
+msgctxt "@label"
+msgid "System"
+msgstr "Sistema"
+
+msgctxt "@label"
+msgid "Idle"
+msgstr "Inattiva"
+
+msgctxt "@info:status"
+msgid "Unable to read CPU cores"
+msgstr "Impossibile leggere i core della CPU"
+
+msgctxt "@label"
+msgid "CPU Cores"
+msgstr "Core della CPU"
+
+msgctxt "@label core count and average usage"
+msgid "%1 cores · avg %2"
+msgstr "%1 core · media %2"
+
+msgctxt "@info:status"
+msgid "N/A"
+msgstr "N/D"
+
+msgctxt "@label"
+msgid "CPU"
+msgstr "CPU"
+
+msgctxt "@label"
+msgid "CPU Usage"
+msgstr "Uso della CPU"
+
+msgctxt "@label"
+msgid "Model"
+msgstr "Modello"
+
+msgctxt "@label"
+msgid "Logical CPUs"
+msgstr "CPU logiche"
+
+msgctxt "@label"
+msgid "Cores"
+msgstr "Core"
+
+msgctxt "@label"
+msgid "Temperature"
+msgstr "Temperatura"
+
+msgctxt "@label"
+msgid "Fan"
+msgstr "Ventola"
+
+msgctxt "@label storage in terabytes"
+msgid "%1 TB"
+msgstr "%1 TB"
+
+msgctxt "@label storage in gigabytes"
+msgid "%1 GB"
+msgstr "%1 GB"
+
+msgctxt "@label storage in megabytes"
+msgid "%1 MB"
+msgstr "%1 MB"
+
+msgctxt "@label disk megabytes per second"
+msgid "%1 MB/s"
+msgstr "%1 MB/s"
+
+msgctxt "@label disk kilobytes per second"
+msgid "%1 KB/s"
+msgstr "%1 KB/s"
+
+msgctxt "@label disk bytes per second"
+msgid "%1 B/s"
+msgstr "%1 B/s"
+
+msgctxt "@info:status"
+msgid "Unable to read disk devices"
+msgstr "Impossibile leggere i dischi"
+
+msgctxt "@info:status"
+msgid "Unable to parse disk devices"
+msgstr "Impossibile interpretare i dischi"
+
+msgctxt "@label"
+msgid "Physical Disks"
+msgstr "Dischi fisici"
+
+msgctxt "@label"
+msgid "Mount Points"
+msgstr "Punti di mount"
+
+msgctxt "@label"
+msgid "R/W per disk"
+msgstr "L/S per disco"
+
+msgctxt "@title:tab"
+msgid "Disks"
+msgstr "Dischi"
+
+msgctxt "@title:tab"
+msgid "Mounts"
+msgstr "Mount"
+
+msgctxt "@label disk read indicator"
+msgid "R"
+msgstr "L"
+
+msgctxt "@label disk write indicator"
+msgid "W"
+msgstr "S"
+
+msgctxt "@label disk used from total"
+msgid "Used %1 from %2"
+msgstr "Usati %1 su %2"
+
+msgctxt "@label disk percent"
+msgid "%1%"
+msgstr "%1%"
+
+msgctxt "@label mount source and disk"
+msgid "%1 on %2"
+msgstr "%1 su %2"
+
+msgctxt "@info:status"
+msgid "No disk data yet"
+msgstr "Ancora nessun dato sui dischi"
+
+msgid "KStats"
+msgstr "KStats"
+
+msgctxt "@label"
+msgid "Live system stats"
+msgstr "Statistiche di sistema in tempo reale"
+
+msgctxt "@action"
+msgid "Open System Monitor"
+msgstr "Apri Monitor di sistema"
+
+msgctxt "@title:tab"
+msgid "CPU"
+msgstr "CPU"
+
+msgctxt "@title:tab"
+msgid "RAM"
+msgstr "RAM"
+
+msgctxt "@title:tab"
+msgid "GPU"
+msgstr "GPU"
+
+msgctxt "@title:tab"
+msgid "NET"
+msgstr "RETE"
+
+msgctxt "@title:tab"
+msgid "DISK"
+msgstr "DISCO"
+
+msgctxt "@label"
+msgid "All GPUs"
+msgstr "Tutte le GPU"
+
+msgctxt "@label GPU index"
+msgid "GPU %1"
+msgstr "GPU %1"
+
+msgctxt "@label"
+msgid "GPU"
+msgstr "GPU"
+
+msgctxt "@label"
+msgid "Graphics processor usage"
+msgstr "Uso del processore grafico"
+
+msgctxt "@label"
+msgid "GPU Memory"
+msgstr "Memoria della GPU"
+
+msgctxt "@label"
+msgid "Graphics memory used"
+msgstr "Memoria grafica in uso"
+
+msgctxt "@label"
+msgid "GPU Temperature"
+msgstr "Temperatura della GPU"
+
+msgctxt "@label"
+msgid "Graphics processor temperature"
+msgstr "Temperatura del processore grafico"
+
+msgctxt "@info:status"
+msgid "No GPU sensors found"
+msgstr "Nessun sensore della GPU trovato"
+
+msgctxt "@info:status"
+msgid "Off"
+msgstr "Spento"
+
+msgctxt "@label rate in megabytes per second"
+msgid "%1 MB/s"
+msgstr "%1 MB/s"
+
+msgctxt "@label rate in kilobytes per second"
+msgid "%1 KB/s"
+msgstr "%1 KB/s"
+
+msgctxt "@label rate in bytes per second"
+msgid "%1 B/s"
+msgstr "%1 B/s"
+
+msgctxt "@label network megabytes per second"
+msgid "%1 MB/s"
+msgstr "%1 MB/s"
+
+msgctxt "@label network kilobytes per second"
+msgid "%1 KB/s"
+msgstr "%1 KB/s"
+
+msgctxt "@label network bytes per second"
+msgid "%1 B/s"
+msgstr "%1 B/s"
+
+msgctxt "@label wifi interface"
+msgid "Wi-Fi (%1)"
+msgstr "Wi-Fi (%1)"
+
+msgctxt "@label wired interface"
+msgid "Ethernet (%1)"
+msgstr "Ethernet (%1)"
+
+msgctxt "@label"
+msgid "Wi-Fi"
+msgstr "Wi-Fi"
+
+msgctxt "@label"
+msgid "Wired"
+msgstr "Cablata"
+
+msgctxt "@label"
+msgid "Upload"
+msgstr "Invio"
+
+msgctxt "@label"
+msgid "Download"
+msgstr "Ricezione"
+
+msgctxt "@label"
+msgid "Usage History"
+msgstr "Cronologia d'uso"
+
+msgctxt "@label"
+msgid "Public IP"
+msgstr "IP pubblico"
+
+msgctxt "@label"
+msgid "Local IP"
+msgstr "IP locale"
+
+msgctxt "@label"
+msgid "Interface"
+msgstr "Interfaccia"
+
+msgctxt "@label"
+msgid "Network"
+msgstr "Rete"
+
+msgctxt "@label"
+msgid "Physical address"
+msgstr "Indirizzo fisico"
+
+msgctxt "@label memory in gigabytes"
+msgid "%1 GB"
+msgstr "%1 GB"
+
+msgctxt "@label memory in megabytes"
+msgid "%1 MB"
+msgstr "%1 MB"
+
+msgctxt "@label swap used over total"
+msgid "%1 / %2"
+msgstr "%1 / %2"
+
+msgctxt "@label"
+msgid "RAM"
+msgstr "RAM"
+
+msgctxt "@label"
+msgid "RAM Usage"
+msgstr "Uso della RAM"
+
+msgctxt "@label percent value"
+msgid "%1%"
+msgstr "%1%"
+
+msgctxt "@label"
+msgid "Total"
+msgstr "Totale"
+
+msgctxt "@label"
+msgid "Used"
+msgstr "Usata"
+
+msgctxt "@label"
+msgid "Available"
+msgstr "Disponibile"
+
+msgctxt "@label"
+msgid "Page Cache"
+msgstr "Cache delle pagine"
+
+msgctxt "@label"
+msgid "App"
+msgstr "Applicazioni"
+
+msgctxt "@label"
+msgid "Kernel"
+msgstr "Kernel"
+
+msgctxt "@label"
+msgid "Compressed"
+msgstr "Compressa"
+
+msgctxt "@label"
+msgid "Swap"
+msgstr "Swap"
+
+msgctxt "@label"
+msgid "NET"
+msgstr "RETE"
+
+msgctxt "@label"
+msgid "DISK"
+msgstr "DISCO"
+
+msgctxt "@label data in gigabytes"
+msgid "%1 GB"
+msgstr "%1 GB"
+
+msgctxt "@label data in megabytes"
+msgid "%1 MB"
+msgstr "%1 MB"
+
+msgctxt "@label data in kilobytes"
+msgid "%1 KB"
+msgstr "%1 KB"
+
+msgctxt "@label cpu percent"
+msgid "%1%"
+msgstr "%1%"
+
+msgctxt "@label application process count and memory"
+msgid "%1 process · %2"
+msgid_plural "%1 processes · %2"
+msgstr[0] "%1 processo · %2"
+msgstr[1] "%1 processi · %2"
+
+msgctxt "@label application process count and cpu"
+msgid "%1 process · %2% CPU"
+msgid_plural "%1 processes · %2% CPU"
+msgstr[0] "%1 processo · %2% CPU"
+msgstr[1] "%1 processi · %2% CPU"
+
+msgctxt "@label network upload rate"
+msgid "Upload %1"
+msgstr "Invio %1"
+
+msgctxt "@label disk write rate"
+msgid "Write %1"
+msgstr "Scrittura %1"
+
+msgctxt "@label"
+msgid "Background Services"
+msgstr "Servizi in background"
+
+msgctxt "@label"
+msgid "Top Applications"
+msgstr "Applicazioni principali"
+
+msgctxt "@info:status"
+msgid "No application data yet"
+msgstr "Ancora nessun dato sulle applicazioni"
+
+msgctxt "@info:status"
+msgid "Applications view is unsupported on this system"
+msgstr "La vista delle applicazioni non è supportata su questo sistema"
+
+msgid "Quick settings, volume, brightness and media"
+msgstr "Impostazioni rapide, volume, luminosità e multimedia"
+
+msgid "Changelog"
+msgstr "Novità"
+
+msgid "Releases"
+msgstr "Versioni"
+
+msgid "Home page"
+msgstr "Pagina del progetto"
+
+msgid "KDE Store"
+msgstr "KDE Store"
+
+msgid "Issues"
+msgstr "Segnalazioni"
+
+msgid "Current issues"
+msgstr "Segnalazioni aperte"
+
+msgid "Report a bug"
+msgstr "Segnala un problema"
+
+msgid "Request a feature"
+msgstr "Richiedi una funzione"
+
+msgid "Help"
+msgstr "Aiuto"
+
+msgid "FAQ"
+msgstr "Domande frequenti"
+
+msgid "GitHub Discussions"
+msgstr "Discussioni su GitHub"
+
+msgid "Send an email"
+msgstr "Invia un'email"
+
+msgid "Donate"
+msgstr "Dona"
+
+msgid "More projects"
+msgstr "Altri progetti"
+
+msgid "Links"
+msgstr "Collegamenti"
+
+msgid "Surfaces"
+msgstr "Superfici"
+
+msgid "Content"
+msgstr "Contenuto"
+
+msgid "Inverse"
+msgstr "Inversi"
+
+msgid "Utility"
+msgstr "Utilità"
+
+msgid "Custom color-container (color/onColor)"
+msgstr "Colori e contenitori personalizzati (color/onColor)"
+
+msgid "unknown"
+msgstr "sconosciuta"
+
+msgid "The service (<strong>%1</strong>) is older than the version this page was written for (<strong>%2</strong>). Some features may be missing or not work as intended."
+msgstr "Il servizio (<strong>%1</strong>) è più vecchio della versione per cui è stata scritta questa pagina (<strong>%2</strong>). Alcune funzioni potrebbero mancare o non andare come previsto."
+
+msgid "The service (<strong>%1</strong>) is newer than the version this page was written for (<strong>%2</strong>). Some features may be missing or not work as intended."
+msgstr "Il servizio (<strong>%1</strong>) è più recente della versione per cui è stata scritta questa pagina (<strong>%2</strong>). Alcune funzioni potrebbero mancare o non andare come previsto."
+
+msgid "Automatic theming is paused"
+msgstr "Colori automatici in pausa"
+
+msgid "Automatic theming is on"
+msgstr "Colori automatici attivi"
+
+msgid "Resume"
+msgstr "Riprendi"
+
+msgid "Pause"
+msgstr "Pausa"
+
+msgid "Backend is not running. This Plasmoid requires <a href=\"https://github.com/luisbocanegra/kde-material-you-colors\">kde-matugen-colors</a> to be installed and running to work."
+msgstr "Il servizio non è attivo. Questa scheda richiede che <a href=\"https://github.com/luisbocanegra/kde-material-you-colors\">kde-matugen-colors</a> sia installato e in esecuzione."
+
+msgid "Start"
+msgstr "Avvia"
+
+msgid "Start && enable Autostart"
+msgstr "Avvia e attiva l'avvio automatico"
+
+msgid "Install guide"
+msgstr "Guida all'installazione"
+
+msgid "Backend not found in system PATH or ~/.local/bin. If installed somewhere else, make sure to execute outside python environment with -a/-cl argument\ne.g /tmp/testenv/bin/kde-matugen-colors -cl"
+msgstr "Servizio non trovato nel PATH di sistema o in ~/.local/bin. Se è installato altrove, eseguilo fuori dall'ambiente Python con l'opzione -a o -cl\nes. /tmp/testenv/bin/kde-matugen-colors -cl"
+
+msgid "Tap to hide"
+msgstr "Tocca per nascondere"
+
+msgid "Colors source"
+msgstr "Origine dei colori"
+
+msgid "Tap to show"
+msgstr "Tocca per mostrare"
+
+msgid "From Wallpaper"
+msgstr "Dallo sfondo"
+
+msgid "on screen"
+msgstr "sullo schermo"
+
+msgid "This screen"
+msgstr "Questo schermo"
+
+msgid "This widget is on screen %1"
+msgstr "Questo widget è sullo schermo %1"
+
+msgid "Select color"
+msgstr "Scegli il colore"
+
+msgid "Fetch colors"
+msgstr "Rileva colori"
+
+msgid "Manually fetch the colors on the current wallpaper"
+msgstr "Rileva manualmente i colori dello sfondo attuale"
+
+msgid "Choose source color"
+msgstr "Scegli il colore di origine"
+
+msgid "Text colors"
+msgstr "Colori del testo"
+
+msgid "Applies to <strong>Konsole</strong>, <strong>Pywal</strong>, <strong>KSyntaxHighlighting</strong>"
+msgstr "Si applica a <strong>Konsole</strong>, <strong>Pywal</strong> e <strong>KSyntaxHighlighting</strong>"
+
+msgid "From Wallpaper/color"
+msgstr "Dallo sfondo o dal colore"
+
+msgid "Choose custom color"
+msgstr "Scegli un colore personalizzato"
+
+msgid "Apply to Pywal"
+msgstr "Applica a Pywal"
+
+msgid "Apply to Konsole"
+msgstr "Applica a Konsole"
+
+msgid "Dark mode"
+msgstr "Modalità scura"
+
+msgid "<strong>Follow color scheme</strong> applies only for Material You color schemes when changed by you or other programs"
+msgstr "<strong>Segui lo schema di colori</strong> vale solo per gli schemi Material You, quando li cambi tu o un altro programma"
+
+msgid "Enabled"
+msgstr "Attiva"
+
+msgid "Disabled"
+msgstr "Disattivata"
+
+msgid "Follow color scheme"
+msgstr "Segui lo schema di colori"
+
+msgid "Color scheme"
+msgstr "Schema di colori"
+
+msgid "Colorfulness"
+msgstr "Intensità dei colori"
+
+msgid "Brightness"
+msgstr "Luminosità"
+
+msgid "Hide advanced settings"
+msgstr "Nascondi le impostazioni avanzate"
+
+msgid "Show advanced settings"
+msgstr "Mostra le impostazioni avanzate"
+
+msgid "Plasma style"
+msgstr "Stile Plasma"
+
+msgid "Dark"
+msgstr "Scuro"
+
+msgid "Not set"
+msgstr "Non impostato"
+
+msgid "Light"
+msgstr "Chiaro"
+
+msgid "Icon theme"
+msgstr "Tema delle icone"
+
+msgid "Titlebar, Toolbar & Window Decorations"
+msgstr "Barra del titolo, barra degli strumenti e decorazioni"
+
+msgid "Titlebar opacity"
+msgstr "Opacità della barra del titolo"
+
+msgid "Requires <strong>Klassy</strong> or <strong>Sierra Breeze Enhanced</strong> window decoration"
+msgstr "Richiede la decorazione <strong>Klassy</strong> o <strong>Sierra Breeze Enhanced</strong>"
+
+msgid "Override titlebar opacity"
+msgstr "Imposta l'opacità della barra del titolo"
+
+msgid "Toolbar opacity"
+msgstr "Opacità della barra degli strumenti"
+
+msgid "Requires <strong>Lightly</strong> Application Style"
+msgstr "Richiede lo stile delle applicazioni <strong>Lightly</strong>"
+
+msgid "Tint Sierra Breeze window decoration buttons"
+msgstr "Colora i pulsanti di Sierra Breeze"
+
+msgid "Tint Klassy window decoration outline"
+msgstr "Colora il contorno di Klassy"
+
+msgid "Tint KDE Rounded Corners desktop effect window outline"
+msgstr "Colora il contorno delle finestre di KDE Rounded Corners"
+
+msgid "Match Titlebar"
+msgstr "Barra del titolo abbinata"
+
+msgid "Window class names e.g konsole alacritty kitty"
+msgstr "Classi delle finestre, es. konsole alacritty kitty"
+
+msgid "Match Titlebar and Window color for these themed windows (space separated)"
+msgstr "Abbina il colore della barra del titolo a quello della finestra per queste finestre (separate da spazi)"
+
+msgid "Run script"
+msgstr "Esegui uno script"
+
+msgid "Absolute path of script to be executed on start or wallpaper/dark/light/settings change"
+msgstr "Percorso completo dello script da eseguire all'avvio o quando cambiano lo sfondo, la modalità chiara o scura o le impostazioni"
+
+msgid "Script"
+msgstr "Script"
+
+msgid "e.g. %1"
+msgstr "es. %1"
+
+msgid "Delay & screenshot options"
+msgstr "Ritardi e schermate"
+
+msgid "Startup delay (seconds)"
+msgstr "Ritardo all'avvio (secondi)"
+
+msgid "Delay before doing anything\nUseful for waiting for other utilities that may change themes on boot (default is 0)"
+msgstr "Attesa prima di iniziare\nUtile se all'avvio altri programmi cambiano il tema (predefinito: 0)"
+
+msgid "Wallpaper detection delay"
+msgstr "Intervallo di controllo dello sfondo"
+
+msgid "Main loop delay (in seconds).\nUseful for decreasing unnecessary detections or save a bit of power (default is 1)"
+msgstr "Intervallo tra i controlli, in secondi.\nAumentalo per ridurre i controlli inutili e risparmiare un po' di energia (predefinito: 1)"
+
+msgid "Screenshot method delay"
+msgstr "Intervallo tra le schermate"
+
+msgid "Delay after taking screenshot (in seconds).\nUseful for live wallpapers that display a constant transition based on time or other circumstances, which would trigger colors generation too often (default is 900)"
+msgstr "Attesa dopo ogni schermata, in secondi.\nUtile con gli sfondi animati che cambiano di continuo e farebbero rigenerare i colori troppo spesso (predefinito: 900)"
+
+msgid "Manual color fetch only"
+msgstr "Rileva i colori solo manualmente"
+
+msgid "The backend won't fetch the colors in the delay times, instead, it will fetch only when the 'Fetch colors' button is pressed by the user. Useful when using dynamic wallpapers."
+msgstr "Il servizio rileva i colori solo quando premi «Rileva colori», non a intervalli. Utile con gli sfondi dinamici."
+
+msgid "Only use screenshot method"
+msgstr "Usa solo le schermate"
+
+msgid "Forces the backend to take screenshot of the desktop, instead of trying to get the wallpaper from Plasma.\nThis method uses more resources if the time between screenshots is too small!"
+msgstr "Il servizio cattura sempre una schermata del desktop invece di chiedere lo sfondo a Plasma.\nSe l'intervallo tra le schermate è troppo breve, consuma più risorse!"
+
+msgid "Single screenshot mode"
+msgstr "Una sola schermata"
+
+msgid "Only extract colors from screenshot after changing wallpaper plugin. This option makes sense for wallpaper plugins that display an animated loop that never stops. Makes the color extraction run only a single time instead of detecting every change."
+msgstr "Ricava i colori dalla schermata solo quando cambia il tipo di sfondo. Utile con le animazioni continue: i colori vengono rilevati una sola volta invece che a ogni cambiamento."
+
+msgid "Frames and outlines"
+msgstr "Cornici e contorni"
+
+msgid "Contrast"
+msgstr "Contrasto"
+
+msgid "Values below 15% may produce visually awkward effects with some applications and color schemes."
+msgstr "Valori sotto il 15% possono dare risultati poco gradevoli con alcune applicazioni e alcuni schemi di colori."
+
+msgid "Spec Version"
+msgstr "Versione delle specifiche"
+
+msgid "Version"
+msgstr "Versione"
+
+msgid "The version of the material color specification to use"
+msgstr "Versione delle specifiche dei colori Material da usare"
+
+msgid "Colors"
+msgstr "Colori"
+
+msgid "About %1"
+msgstr "Informazioni su %1"
+
+msgid "Widget version: %1"
+msgstr "Versione del widget: %1"
+
+msgid "Service version: %1"
+msgstr "Versione del servizio: %1"
+
+msgid "Sound"
+msgstr "Audio"
+
+msgid "No output device"
+msgstr "Nessun dispositivo di uscita"
+
+msgid "Unknown device"
+msgstr "Dispositivo sconosciuto"
+
+msgid "Output"
+msgstr "Uscita"
+
+msgid "Apps"
+msgstr "Applicazioni"
+
+msgid "No apps are playing sound. Apps appear here with their own volume while they play."
+msgstr "Nessuna applicazione sta riproducendo audio. Le applicazioni compaiono qui, con il proprio volume, mentre riproducono."
+
+msgid "Input"
+msgstr "Ingresso"
+
+msgid "Muted"
+msgstr "Silenziato"
+
+msgid "Sound settings"
+msgstr "Impostazioni audio"
+
+msgid "Off"
+msgstr "Disattivo"
+
+msgid "No devices connected"
+msgstr "Nessun dispositivo connesso"
+
+msgid "Connected to %1"
+msgstr "Connesso a %1"
+
+msgctxt "Number of connected devices"
+msgid "%1 device connected"
+msgid_plural "%1 devices connected"
+msgstr[0] "%1 dispositivo connesso"
+msgstr[1] "%1 dispositivi connessi"
+
+msgid "No paired devices"
+msgstr "Nessun dispositivo associato"
+
+msgid "Bluetooth is off"
+msgstr "Il Bluetooth è spento"
+
+msgid "Connecting…"
+msgstr "Connessione…"
+
+msgid "Disconnecting…"
+msgstr "Disconnessione…"
+
+msgid "Connected · %1% battery"
+msgstr "Connesso · batteria %1%"
+
+msgid "Connected"
+msgstr "Connesso"
+
+msgid "Not connected"
+msgstr "Non connesso"
+
+msgid "Disconnect"
+msgstr "Disconnetti"
+
+msgid "Pair device…"
+msgstr "Associa dispositivo…"
+
+msgid "Bluetooth settings"
+msgstr "Impostazioni Bluetooth"
+
+msgctxt "Number of clipboard history entries"
+msgid "%1 item"
+msgid_plural "%1 items"
+msgstr[0] "%1 elemento"
+msgstr[1] "%1 elementi"
+
+msgid "Empty"
+msgstr "Vuoto"
+
+msgid "Image, %1 × %2"
+msgstr "Immagine, %1 × %2"
+
+msgctxt "Image dimensions"
+msgid "%1 × %2"
+msgstr "%1 × %2"
+
+msgid "Remove from history"
+msgstr "Rimuovi dalla cronologia"
+
+msgid "Nothing copied yet"
+msgstr "Ancora niente di copiato"
+
+msgid "Clear history"
+msgstr "Cancella cronologia"
+
+msgid "Copied %1"
+msgstr "Copiato %1"
+
+msgid "Click a color to copy it"
+msgstr "Fai clic su un colore per copiarlo"
+
+msgid "Copy %1"
+msgstr "Copia %1"
+
+msgid "No colors picked yet"
+msgstr "Nessun colore ancora selezionato"
+
+msgid "Pick a color"
+msgstr "Seleziona un colore"
+
+msgid "Clear"
+msgstr "Cancella"
+
+msgid "On · %1"
+msgstr "Attivo · %1"
+
+msgid "Airplane mode is on"
+msgstr "La modalità aereo è attiva"
+
+msgid "Starting…"
+msgstr "Avvio…"
+
+msgid "Network name"
+msgstr "Nome della rete"
+
+msgid "Password"
+msgstr "Password"
+
+msgid "Hide password"
+msgstr "Nascondi password"
+
+msgid "Show password"
+msgstr "Mostra password"
+
+msgid "Copy password"
+msgstr "Copia password"
+
+msgid "Turn the hotspot off to change the name or password."
+msgstr "Spegni l'hotspot per cambiare nome o password."
+
+msgid "Most Wi-Fi cards can't be connected to a network and be a hotspot at the same time, so starting it may disconnect this computer from Wi-Fi."
+msgstr "La maggior parte delle schede Wi-Fi non può essere connessa a una rete e fare da hotspot contemporaneamente, quindi avviarlo potrebbe disconnettere questo computer dal Wi-Fi."
+
+msgid "The password needs at least 8 characters."
+msgstr "La password deve avere almeno 8 caratteri."
+
+msgid "No connected devices"
+msgstr "Nessun dispositivo connesso"
+
+msgid "Open KDE Connect on your phone, on the same network as this computer"
+msgstr "Apri KDE Connect sul telefono, nella stessa rete di questo computer"
+
+msgid "Open KDE Connect"
+msgstr "Apri KDE Connect"
+
+msgid "Send Files to %1"
+msgstr "Invia file a %1"
+
+msgid "%1% charging"
+msgstr "%1% in carica"
+
+msgctxt "Battery charge percentage"
+msgid "%1%"
+msgstr "%1%"
+
+msgid "Ring my phone"
+msgstr "Fai squillare il telefono"
+
+msgid "Browse this device"
+msgstr "Sfoglia questo dispositivo"
+
+msgid "Send files (or drop them here)"
+msgstr "Invia file (o trascinali qui)"
+
+msgid "Send Clipboard"
+msgstr "Invia appunti"
+
+msgid "Remote keyboard"
+msgstr "Tastiera remota"
+
+msgid "Type here to type on %1"
+msgstr "Scrivi qui per scrivere su %1"
+
+msgid "Dismiss all"
+msgstr "Ignora tutte"
+
+msgid "Reply"
+msgstr "Rispondi"
+
+msgid "Dismiss"
+msgstr "Ignora"
+
+msgctxt "@info:placeholder"
+msgid "Reply to %1…"
+msgstr "Rispondi a %1…"
+
+msgid "Send"
+msgstr "Invia"
+
+msgid "Paused by an app"
+msgstr "In pausa per un'applicazione"
+
+msgid "Paused until %1"
+msgstr "In pausa fino alle %1"
+
+msgid "Paused"
+msgstr "In pausa"
+
+msgid "Starts at %1"
+msgstr "Inizia alle %1"
+
+msgctxt "Colour temperature"
+msgid "On · %1 K"
+msgstr "Accesa · %1 K"
+
+msgctxt "A time tomorrow"
+msgid "%1 tomorrow"
+msgstr "domani alle %1"
+
+msgid "Resume now"
+msgstr "Riprendi ora"
+
+msgid "Otherwise it resumes at %1"
+msgstr "Altrimenti riprende alle %1"
+
+msgid "Pause for an hour"
+msgstr "Pausa per un'ora"
+
+msgid "Until %1"
+msgstr "Fino alle %1"
+
+msgid "Pause until tomorrow morning"
+msgstr "Pausa fino a domattina"
+
+msgid "Night colour temperature"
+msgstr "Temperatura del colore notturna"
+
+msgctxt "Colour temperature in kelvin"
+msgid "%1 K"
+msgstr "%1 K"
+
+msgctxt "Night Light colour temperature, the warm end"
+msgid "Warmer"
+msgstr "Più calda"
+
+msgctxt "Night Light colour temperature, the cool end"
+msgid "Cooler"
+msgstr "Più fredda"
+
+msgid "Night Light settings"
+msgstr "Impostazioni della luce notturna"
+
+msgid "Battery and Power"
+msgstr "Batteria e consumi"
+
+msgid "Power Monitor"
+msgstr "Monitor dei consumi"
+
+msgctxt "Not available"
+msgid "N/A"
+msgstr "N/D"
+
+msgctxt "Watts into the battery"
+msgid "%1 W → battery"
+msgstr "%1 W → batteria"
+
+msgctxt "Time until the battery is full"
+msgid "full in %1"
+msgstr "carica tra %1"
+
+msgctxt "Watts drawn from the battery"
+msgid "%1 W load"
+msgstr "%1 W di carico"
+
+msgctxt "Battery time left"
+msgid "%1 left"
+msgstr "%1 rimanenti"
+
+msgid "CPU package power"
+msgstr "Consumo del package CPU"
+
+msgid "Platform power"
+msgstr "Consumo della piattaforma"
+
+msgid "Battery charge level (%) from /sys/class/power_supply/BAT*/capacity."
+msgstr "Livello di carica della batteria (%) da /sys/class/power_supply/BAT*/capacity."
+
+msgid "Battery temperature (°C) from sysfs / thermal zone."
+msgstr "Temperatura della batteria (°C) da sysfs / zona termica."
+
+msgid "System power (RAPL PSYS) — whole-platform reading. Note: PSYS scope is firmware-defined and on some Intel CPUs under-reports. Switch source in Configure if it looks off."
+msgstr "Consumo del sistema (RAPL PSYS): lettura dell'intera piattaforma. Nota: cosa misura PSYS dipende dal firmware e su alcune CPU Intel è sottostimato."
+
+msgid "CPU package power (RAPL package-0) — CPU + iGPU only, excludes display, RAM, NIC, etc. Whole-system draw is not measurable on this hardware; battery power_now reflects total when discharging."
+msgstr "Consumo del package CPU (RAPL package-0): solo CPU e GPU integrata, esclusi schermo, RAM, scheda di rete ecc. Il consumo dell'intero sistema non è misurabile su questo hardware; a batteria, power_now indica il totale."
+
+msgid "Power flowing into the battery (charge rate). Wall draw is higher due to system consumption + charger losses."
+msgstr "Potenza che entra nella batteria (velocità di carica). Il consumo dalla presa è maggiore, per il consumo del sistema e le perdite del caricatore."
+
+msgid "Battery load. System (RAPL) power is locked to root on this kernel — see Configure for the unlock recipe."
+msgstr "Carico sulla batteria. Su questo kernel il consumo del sistema (RAPL) è leggibile solo da root."
+
+msgid "Battery load — total power being delivered from the cells to the system."
+msgstr "Carico sulla batteria: potenza totale che le celle forniscono al sistema."
+
+msgid "Power (W)"
+msgstr "Consumo (W)"
+
+msgid "Battery %"
+msgstr "Batteria %"
+
+msgid "Temp (°C)"
+msgstr "Temp. (°C)"
+
+msgid "Collecting data… (%1 sample)"
+msgid_plural "Collecting data… (%1 samples)"
+msgstr[0] "Raccolta dati… (%1 campione)"
+msgstr[1] "Raccolta dati… (%1 campioni)"
+
+msgctxt "Graph legend"
+msgid "→ battery"
+msgstr "→ batteria"
+
+msgctxt "Graph legend"
+msgid "load"
+msgstr "carico"
+
+msgctxt "Graph legend"
+msgid "CPU package"
+msgstr "package CPU"
+
+msgctxt "Graph legend"
+msgid "system"
+msgstr "sistema"
+
+msgid "Profile:"
+msgstr "Profilo:"
+
+msgid "Power Save"
+msgstr "Risparmio energetico"
+
+msgid "Balanced"
+msgstr "Bilanciato"
+
+msgid "Performance"
+msgstr "Prestazioni"
+
+msgid "Battery Health"
+msgstr "Salute della batteria"
+
+msgid "Not installed"
+msgstr "Non installato"
+
+msgctxt "This computer's name and Tailscale address"
+msgid "%1 · %2"
+msgstr "%1 · %2"
+
+msgid "Login needed"
+msgstr "Accesso richiesto"
+
+msgid "Disconnected"
+msgstr "Disconnesso"
+
+msgid "Address copied"
+msgstr "Indirizzo copiato"
+
+msgid "Online"
+msgstr "Online"
+
+msgid "Offline"
+msgstr "Offline"
+
+msgctxt "Tailscale device: state, address"
+msgid "%1, %2"
+msgstr "%1, %2"
+
+msgid "Copy the address"
+msgstr "Copia l'indirizzo"
+
+msgid "Search devices…"
+msgstr "Cerca dispositivi…"
+
+msgid "This device"
+msgstr "Questo dispositivo"
+
+msgctxt "Number of Tailscale devices"
+msgid "Online (%1)"
+msgstr "Online (%1)"
+
+msgctxt "Number of Tailscale devices"
+msgid "Offline (%1)"
+msgstr "Offline (%1)"
+
+msgid "No devices found"
+msgstr "Nessun dispositivo trovato"
+
+msgid "No other devices are online"
+msgstr "Nessun altro dispositivo è online"
+
+msgid "No other devices in the tailnet"
+msgstr "Nessun altro dispositivo nella tailnet"
+
+msgid "Log in to Tailscale"
+msgstr "Accedi a Tailscale"
+
+msgid "Tailscale is disconnected"
+msgstr "Tailscale è disconnesso"
+
+msgid "Tailscale needs you to log in, in the browser."
+msgstr "Tailscale richiede l'accesso dal browser."
+
+msgid "Connect to see the tailnet's devices."
+msgstr "Connettiti per vedere i dispositivi della tailnet."
+
+msgid "Open the login page"
+msgstr "Apri la pagina di accesso"
+
+msgid "Log in"
+msgstr "Accedi"
+
+msgctxt "Number of connected VPNs"
+msgid "%1 connected"
+msgid_plural "%1 connected"
+msgstr[0] "%1 connessa"
+msgstr[1] "%1 connesse"
+
+msgid "No VPN set up"
+msgstr "Nessuna VPN configurata"
+
+msgid "IPv6 isn't going through the VPN"
+msgstr "L'IPv6 non passa dalla VPN"
+
+msgid "This VPN only carries IPv4, so websites that use IPv6 can still see your real address (through %1). Turn off IPv6 for your normal connection in the network settings, or use a VPN configuration that includes IPv6, such as WireGuard."
+msgstr "Questa VPN trasporta solo IPv4, quindi i siti che usano IPv6 possono ancora vedere il tuo indirizzo reale (tramite %1). Disattiva l'IPv6 per la connessione normale nelle impostazioni di rete, oppure usa una configurazione VPN che includa l'IPv6, come WireGuard."
+
+msgid "Connect"
+msgstr "Connetti"
+
+msgid "VPN connections are added in the network settings, for example by importing a configuration file from your VPN provider."
+msgstr "Le connessioni VPN si aggiungono nelle impostazioni di rete, per esempio importando un file di configurazione del tuo fornitore VPN."
+
+msgid "Add a VPN…"
+msgstr "Aggiungi una VPN…"
+
+msgid "Weather"
+msgstr "Meteo"
+
+msgid "Add a location…"
+msgstr "Aggiungi una località…"
+
+msgid "Looking for networks…"
+msgstr "Ricerca delle reti…"
+
+msgid "Open"
+msgstr "Aperta"
+
+msgid "Connected · %1"
+msgstr "Connessa · %1"
+
+msgid "Saved · %1"
+msgstr "Salvata · %1"
+
+msgid "Cancel"
+msgstr "Annulla"
+
+msgid "Network settings"
+msgstr "Impostazioni di rete"
+
+msgid "Controls"
+msgstr "Controlli"
+
+msgid "Keep Open"
+msgstr "Tieni aperto"
+
+msgid "Back"
+msgstr "Indietro"
+
+msgctxt "Tab name and its number of unread notifications"
+msgid "%1 (%2)"
+msgstr "%1 (%2)"
+
+msgid "Status"
+msgstr "Stato"
+
+msgid "Charging"
+msgstr "In carica"
+
+msgid "Plugged In"
+msgstr "Collegato"
+
+msgid "Discharging"
+msgstr "In scarica"
+
+msgid "Temperature"
+msgstr "Temperatura"
+
+msgid "Cycle Count"
+msgstr "Cicli di carica"
+
+msgid "Full"
+msgstr "Carica"
+
+msgid "Not charging"
+msgstr "Non in carica"
+
+msgid "Unknown"
+msgstr "Sconosciuto"
+
+msgid "Unmute %1"
+msgstr "Riattiva l'audio di %1"
+
+msgid "Mute %1"
+msgstr "Silenzia %1"
+
+msgctxt "App name: what it plays"
+msgid "%1: %2"
+msgstr "%1: %2"
+
+msgid "Volume of %1"
+msgstr "Volume di %1"
+
+msgid "%1: display settings"
+msgstr "%1: impostazioni dello schermo"
+
+msgid "Display settings"
+msgstr "Impostazioni dello schermo"
+
+msgid "Brightness of %1"
+msgstr "Luminosità di %1"
+
+msgid "Screen brightness"
+msgstr "Luminosità dello schermo"
+
+msgid "Still in use, close any open files first"
+msgstr "Ancora in uso, chiudi prima i file aperti"
+
+msgid "Removable device"
+msgstr "Dispositivo rimovibile"
+
+msgid "Removing…"
+msgstr "Rimozione…"
+
+msgid "Not mounted"
+msgstr "Non montato"
+
+msgctxt "Free space on a drive, e.g. 12 GiB free of 32 GiB"
+msgid "%1 free of %2"
+msgstr "%1 liberi su %2"
+
+msgid "Safely remove"
+msgstr "Rimuovi in sicurezza"
+
+msgid "Previous track"
+msgstr "Traccia precedente"
+
+msgid "Play"
+msgstr "Riproduci"
+
+msgid "Next track"
+msgstr "Traccia successiva"
+
+msgid "Printing"
+msgstr "Stampa in corso"
+
+msgid "Untitled document"
+msgstr "Documento senza titolo"
+
+msgctxt "Print job state on printer"
+msgid "%1 · %2"
+msgstr "%1 · %2"
+
+msgid "Cancel print job"
+msgstr "Annulla la stampa"
+
+msgid "Unmute"
+msgstr "Riattiva audio"
+
+msgid "Mute"
+msgstr "Silenzia"
+
+msgid "Volume"
+msgstr "Volume"
+
+msgid "Sound devices and apps"
+msgstr "Dispositivi audio e applicazioni"
+
+msgctxt "Notification was added less than a minute ago, keep short"
+msgid "Just now"
+msgstr "Ora"
+
+msgctxt "Notification was added minutes ago, keep short"
+msgid "%1 min ago"
+msgid_plural "%1 min ago"
+msgstr[0] "%1 min fa"
+msgstr[1] "%1 min fa"
+
+msgctxt "Job is paused"
+msgid "Paused · %1%"
+msgstr "In pausa · %1%"
+
+msgctxt "Bytes per second"
+msgid "%1/s"
+msgstr "%1/s"
+
+msgctxt "Job progress"
+msgid "%1%"
+msgstr "%1%"
+
+msgid "Notification settings"
+msgstr "Impostazioni delle notifiche"
+
+msgid "Close"
+msgstr "Chiudi"
+
+msgid "Open %1"
+msgstr "Apri %1"
+
+msgctxt "Resume a paused job"
+msgid "Resume"
+msgstr "Riprendi"
+
+msgctxt "Pause a running job"
+msgid "Pause"
+msgstr "Pausa"
+
+msgctxt "Cancel a running job"
+msgid "Cancel"
+msgstr "Annulla"
+
+msgctxt "Open where a finished job put its files"
+msgid "Open"
+msgstr "Apri"
+
+msgid "Clear all"
+msgstr "Cancella tutto"
+
+msgid "No notifications"
+msgstr "Nessuna notifica"
+
+msgctxt "App name and how many notifications it has"
+msgid "%2 · %1 notification"
+msgid_plural "%2 · %1 notifications"
+msgstr[0] "%2 · %1 notifica"
+msgstr[1] "%2 · %1 notifiche"
+
+msgid "Show fewer"
+msgstr "Mostra meno"
+
+msgid "Show %1 more"
+msgid_plural "Show %1 more"
+msgstr[0] "Mostra %1 altra"
+msgstr[1] "Mostra altre %1"
+
+msgid "Close all from %1"
+msgstr "Chiudi tutte di %1"
+
+msgid "Tailscale isn't responding"
+msgstr "Tailscale non risponde"
+
+msgid "Tailscale couldn't change the connection"
+msgstr "Tailscale non è riuscito a cambiare la connessione"
+
+msgid "More options"
+msgstr "Altre opzioni"
+
+msgid "On"
+msgstr "Attivo"
+
+msgctxt "Number of connected devices"
+msgid "%1 connected"
+msgid_plural "%1 connected"
+msgstr[0] "%1 connesso"
+msgstr[1] "%1 connessi"
+
+msgid "Bluetooth devices"
+msgstr "Dispositivi Bluetooth"
+
+msgid "Picked colors"
+msgstr "Colori selezionati"
+
+msgid "Custom"
+msgstr "Personalizzato"
+
+msgid "Not set up"
+msgstr "Non configurato"
+
+msgid "Running…"
+msgstr "In esecuzione…"
+
+msgctxt "A custom tile that runs a command when clicked"
+msgid "Run"
+msgstr "Esegui"
+
+msgid "Edit this tile"
+msgstr "Modifica questo riquadro"
+
+msgctxt "Short for Do Not Disturb"
+msgid "DND"
+msgstr "Non disturb."
+
+msgid "Network name and password"
+msgstr "Nome della rete e password"
+
+msgctxt "Device name · battery percentage"
+msgid "%1 · %2%"
+msgstr "%1 · %2%"
+
+msgid "Sleep blocked"
+msgstr "Sospensione bloccata"
+
+msgid "BlackBird HUD is keeping the computer awake"
+msgstr "BlackBird HUD sta mantenendo attivo il computer"
+
+msgid "Automatic theming"
+msgstr "Colori automatici"
+
+msgid "KDE Matugen Colors settings"
+msgstr "Impostazioni di KDE Matugen Colors"
+
+msgid "Audio devices"
+msgstr "Dispositivi audio"
+
+msgctxt "Night Light is paused until a time"
+msgid "Paused until %1"
+msgstr "In pausa fino alle %1"
+
+msgctxt "Night Light starts at a time"
+msgid "From %1"
+msgstr "Dalle %1"
+
+msgid "Pause, temperature and more"
+msgstr "Pausa, temperatura e altro"
+
+msgid "Battery and power graph"
+msgstr "Grafico di batteria e consumi"
+
+msgid "Select a region"
+msgstr "Seleziona un'area"
+
+msgid "More capture modes"
+msgstr "Altre modalità di cattura"
+
+msgid "Region"
+msgstr "Area"
+
+msgid "Full screen"
+msgstr "Schermo intero"
+
+msgid "Active window"
+msgstr "Finestra attiva"
+
+msgid "Record a region"
+msgstr "Registra un'area"
+
+msgid "Record the screen"
+msgstr "Registra lo schermo"
+
+msgid "Open Spectacle"
+msgstr "Apri Spectacle"
+
+msgctxt "Number of Tailscale devices online"
+msgid "%1 device online"
+msgid_plural "%1 devices online"
+msgstr[0] "%1 online"
+msgstr[1] "%1 online"
+
+msgid "Tailnet devices"
+msgstr "Dispositivi della tailnet"
+
+msgid "VPN connections"
+msgstr "Connessioni VPN"
+
+msgid "Airplane mode"
+msgstr "Modalità aereo"
+
+msgid "Hardware switch off"
+msgstr "Interruttore hardware spento"
+
+msgid "Wi-Fi networks"
+msgstr "Reti Wi-Fi"
+
+msgid "GPU usage"
+msgstr "Uso della GPU"
+
+msgid "CPU usage"
+msgstr "Uso della CPU"
+
+msgctxt "Video memory in use, e.g. 4.1 GiB of 16.0 GiB"
+msgid "VRAM %1 of %2"
+msgstr "VRAM %1 di %2"
+
+msgctxt "Memory in use, e.g. 9.3 GiB of 31.2 GiB"
+msgid "RAM %1 of %2"
+msgstr "RAM %1 di %2"
+
+msgctxt "CPU usage, e.g. CPU 12%"
+msgid "CPU %1%"
+msgstr "CPU %1%"
+
+msgctxt "Memory in use, e.g. RAM 9.3 GiB of 31.2 GiB"
+msgid "RAM %1 of %2"
+msgstr "RAM %1 di %2"
+
+msgctxt "GPU usage, e.g. GPU 5%"
+msgid "GPU %1%"
+msgstr "GPU %1%"
+
+msgctxt "Video memory in use, e.g. VRAM 1.2 GiB of 8.0 GiB"
+msgid "VRAM %1 of %2"
+msgstr "VRAM %1 di %2"
+
+msgid "Users settings"
+msgstr "Impostazioni degli utenti"
+
+msgid "Hourly and 7-day forecast"
+msgstr "Previsioni orarie e a 7 giorni"

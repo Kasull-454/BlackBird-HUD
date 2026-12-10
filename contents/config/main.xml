@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kcfg xmlns="http://www.kde.org/standards/kcfg/1.0"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.kde.org/standards/kcfg/1.0 http://www.kde.org/standards/kcfg/1.0/kcfg.xsd">
+  <kcfgfile name=""/>
+  <group name="General">
+    <!-- Panel -->
+    <entry name="icon" type="String">
+      <default>emblem-system-symbolic</default>
+    </entry>
+    <entry name="showNetworkIndicator" type="Bool">
+      <default>true</default>
+    </entry>
+    <entry name="showVolumeIndicator" type="Bool">
+      <default>true</default>
+    </entry>
+    <entry name="showBatteryIndicator" type="Bool">
+      <default>true</default>
+    </entry>
+    <entry name="showNotificationIndicator" type="Bool">
+      <default>true</default>
+    </entry>
+    <!-- Playing or paused media, like the system tray's Media Player entry -->
+    <entry name="showMediaIndicator" type="Bool">
+      <default>true</default>
+    </entry>
+
+    <!-- Popup -->
+    <entry name="tiles" type="StringList">
+      <default>wifi,bluetooth,nightlight,dnd,airplane,powerprofile,microphone,kdeconnect,keepawake,darkmode,clipboard,colorpicker,screenshot,hotspot,vpn,tailscale,matugen</default>
+    </entry>
+    <entry name="showSliders" type="Bool">
+      <default>true</default>
+    </entry>
+    <entry name="showMedia" type="Bool">
+      <default>true</default>
+    </entry>
+    <entry name="showDevices" type="Bool">
+      <default>true</default>
+    </entry>
+    <entry name="showPrintQueue" type="Bool">
+      <default>true</default>
+    </entry>
+    <entry name="showNotificationsTab" type="Bool">
+      <default>true</default>
+    </entry>
+    <!-- 1 = Default, 2 = Large (0, the old Small, now shows as Default) -->
+    <entry name="headerIconSize" type="Int">
+      <default>1</default>
+    </entry>
+    <!-- 0 = Default, 1 = Thin -->
+    <entry name="headerHeight" type="Int">
+      <default>0</default>
+    </entry>
+    <!-- Next to your picture and name: 0 = battery ring, 1 = CPU and RAM ring,
+         2 = GPU and VRAM ring, 3 = nothing -->
+    <entry name="headerBadge" type="Int">
+      <default>3</default>
+    </entry>
+    <!-- Your profile picture and name, next to the header's buttons -->
+    <entry name="showUser" type="Bool">
+      <default>true</default>
+    </entry>
+    <!-- Remembered between runs -->
+    <entry name="colorHistory" type="StringList">
+      <default></default>
+    </entry>
+    <!-- Dark Mode tile without default light/dark global themes: what each side applies,
+         updated with whatever was active before each switch. Empty means leave it as is. -->
+    <entry name="lightColorScheme" type="String">
+      <default>BreezeLight</default>
+    </entry>
+    <entry name="darkColorScheme" type="String">
+      <default>BreezeDark</default>
+    </entry>
+    <entry name="lightPlasmaStyle" type="String">
+      <default>default</default>
+    </entry>
+    <entry name="darkPlasmaStyle" type="String">
+      <default></default>
+    </entry>
+    <entry name="lightIconTheme" type="String">
+      <default>breeze</default>
+    </entry>
+    <entry name="darkIconTheme" type="String">
+      <default></default>
+    </entry>
+    <entry name="animateClick" type="Bool">
+      <default>true</default>
+    </entry>
+    <!-- How many tiles share a row unless a tile has its own width ("id:N" in "tiles"): 1, 2, 3 or 4 -->
+    <entry name="tilesPerRow" type="Int">
+      <default>3</default>
+    </entry>
+    <!-- How a tile that is on looks: 0 = pressed Plasma button, 1 = filled with the theme's highlight colour -->
+    <entry name="activeTileStyle" type="Int">
+      <default>0</default>
+    </entry>
+    <!-- Custom tiles, as a JSON array of
+         { "uid", "name", "icon", "onCommand", "offCommand", "statusCommand" }.
+         A custom tile is shown in the popup as "custom-<uid>" in "tiles". -->
+    <entry name="customTiles" type="String">
+      <default>[]</default>
+    </entry>
+    <!-- uids of the custom tiles without a status command that were last switched on -->
+    <entry name="customTilesOn" type="StringList">
+      <default></default>
+    </entry>
+
+    <!-- Tailscale: seconds between checks while BlackBird HUD is open, whether the page lists the
+         devices that are offline, and made-up devices instead of the real ones -->
+    <entry name="tailscaleInterval" type="Int">
+      <default>5</default>
+    </entry>
+    <entry name="tailscaleOffline" type="Bool">
+      <default>true</default>
+    </entry>
+    <entry name="tailscaleDemo" type="Bool">
+      <default>false</default>
+    </entry>
+
+    <!-- Turn off the system tray entries that BlackBird HUD's controls replace (see TrayRules.js) -->
+    <entry name="syncTray" type="Bool">
+      <default>false</default>
+    </entry>
+    <!-- Tray entries to leave on anyway -->
+    <entry name="trayKeep" type="StringList">
+      <default></default>
+    </entry>
+
+    <!-- Weather (from Modern Weather): the banner above the tiles, and its page -->
+    <entry name="showWeather" type="Bool">
+      <default>true</default>
+    </entry>
+    <entry name="weatherUseSystemLocation" type="Bool">
+      <default>true</default>
+    </entry>
+    <entry name="weatherLocationsJson" type="String">
+      <default>[]</default>
+    </entry>
+    <entry name="weatherActiveLocationIndex" type="Int">
+      <default>0</default>
+    </entry>
+    <entry name="weatherTemperatureUnit" type="String">
+      <default>celsius</default>
+    </entry>
+    <entry name="weatherWindSpeedUnit" type="String">
+      <default>kmh</default>
+    </entry>
+    <entry name="weatherPressureUnit" type="String">
+      <default>hpa</default>
+    </entry>
+    <entry name="weatherTimeFormat" type="String">
+      <default>auto</default>
+    </entry>
+    <entry name="weatherRefreshIntervalMinutes" type="Int">
+      <default>15</default>
+    </entry>
+  </group>
+</kcfg>

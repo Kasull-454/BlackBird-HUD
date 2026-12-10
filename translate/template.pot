@@ -1,0 +1,1947 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-04 13:53+0100\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+
+msgid "General"
+msgstr ""
+
+msgid "Tiles"
+msgstr ""
+
+msgid "System Tray"
+msgstr ""
+
+msgctxt "Settings page"
+msgid "Weather: Locations"
+msgstr ""
+
+msgctxt "Settings page"
+msgid "Weather: Units"
+msgstr ""
+
+#, javascript-format
+msgctxt "Battery charge, e.g. 80%"
+msgid "%1%"
+msgstr ""
+
+msgctxt "Time until the battery is full"
+msgid "%1 until full"
+msgstr ""
+
+msgctxt "Battery time left"
+msgid "%1 remaining"
+msgstr ""
+
+msgid "Plugged in, charging"
+msgstr ""
+
+msgid "Plugged in, fully charged"
+msgstr ""
+
+msgid "Plugged in, not charging"
+msgstr ""
+
+msgid "On battery"
+msgstr ""
+
+msgid "Panel icon:"
+msgstr ""
+
+msgid "Shown when all panel indicators are hidden or unavailable"
+msgstr ""
+
+msgid "Panel indicators:"
+msgstr ""
+
+msgid "Network"
+msgstr ""
+
+msgid "Volume (scroll to change it)"
+msgstr ""
+
+msgid "Battery"
+msgstr ""
+
+msgid "Media, while playing or paused"
+msgstr ""
+
+msgid "Notifications, while unread or Do Not Disturb is on"
+msgstr ""
+
+msgid "Show:"
+msgstr ""
+
+msgid "Weather, above the tiles"
+msgstr ""
+
+msgid "Volume and brightness sliders"
+msgstr ""
+
+msgid "Media player"
+msgstr ""
+
+msgid "Removable devices, while plugged in"
+msgstr ""
+
+msgid "Print queue, while printing"
+msgstr ""
+
+msgid "Tabs:"
+msgstr ""
+
+msgid "Notifications"
+msgstr ""
+
+msgid "Header shows:"
+msgstr ""
+
+msgid "Battery (on laptops)"
+msgstr ""
+
+msgid "CPU and RAM usage"
+msgstr ""
+
+msgid "GPU and VRAM usage"
+msgstr ""
+
+msgid "CPU, RAM, GPU and VRAM, as text"
+msgstr ""
+
+msgid "Nothing"
+msgstr ""
+
+msgid "Profile picture and name, next to the buttons"
+msgstr ""
+
+msgid "Header height:"
+msgstr ""
+
+msgctxt "Header height"
+msgid "Default"
+msgstr ""
+
+msgctxt "Header height"
+msgid "Thin"
+msgstr ""
+
+msgid "Header buttons:"
+msgstr ""
+
+msgctxt "Header button size"
+msgid "Default"
+msgstr ""
+
+msgctxt "Header button size"
+msgid "Large"
+msgstr ""
+
+msgid "Animations:"
+msgstr ""
+
+msgid "Squeeze tiles when clicked"
+msgstr ""
+
+msgid "Wi-Fi"
+msgstr ""
+
+msgid "Bluetooth"
+msgstr ""
+
+msgid "Night Light"
+msgstr ""
+
+msgid "Do Not Disturb"
+msgstr ""
+
+msgid "Airplane Mode"
+msgstr ""
+
+msgid "Power Mode"
+msgstr ""
+
+msgid "Microphone"
+msgstr ""
+
+msgid "KDE Connect"
+msgstr ""
+
+msgid "Caffeine"
+msgstr ""
+
+msgid "Dark Mode"
+msgstr ""
+
+msgid "Clipboard"
+msgstr ""
+
+msgid "Color Picker"
+msgstr ""
+
+msgid "Screenshot"
+msgstr ""
+
+msgid "Hotspot"
+msgstr ""
+
+msgid "VPN"
+msgstr ""
+
+msgid "Matugen"
+msgstr ""
+
+msgid "Custom tile"
+msgstr ""
+
+msgctxt "Tile width"
+msgid "Default"
+msgstr ""
+
+msgctxt "Tile width: a quarter of a row"
+msgid "¼ row"
+msgstr ""
+
+msgctxt "Tile width: a third of a row"
+msgid "⅓ row"
+msgstr ""
+
+msgctxt "Tile width: half a row"
+msgid "½ row"
+msgstr ""
+
+msgctxt "Tile width: the whole row"
+msgid "Full row"
+msgstr ""
+
+msgid "4 per row (icon and name)"
+msgstr ""
+
+msgid "3 per row"
+msgstr ""
+
+msgid "2 per row"
+msgstr ""
+
+msgid "1 per row (wide)"
+msgstr ""
+
+msgid "Default tile width:"
+msgstr ""
+
+msgid "Tiles that are on:"
+msgstr ""
+
+msgid "Pressed, like any Plasma button"
+msgstr ""
+
+msgid "Filled with the highlight colour"
+msgstr ""
+
+msgid "Tiles:"
+msgstr ""
+
+msgid "Width of %1"
+msgstr ""
+
+msgid "Move up"
+msgstr ""
+
+msgid "Move down"
+msgstr ""
+
+msgid "Edit this custom tile"
+msgstr ""
+
+msgid "Delete this custom tile"
+msgstr ""
+
+msgid "Add Custom Tile"
+msgstr ""
+
+msgid "Tiles wrap to the next row when they don't fit. Tiles for hardware this computer doesn't have (for example Wi-Fi on a desktop) hide themselves."
+msgstr ""
+
+msgid "Check every (seconds):"
+msgstr ""
+
+msgid "List the devices that are offline too"
+msgstr ""
+
+msgid "Demo: made-up devices, without using Tailscale"
+msgstr ""
+
+msgid "Name and icon:"
+msgstr ""
+
+msgid "Choose an icon"
+msgstr ""
+
+msgid "ON command:"
+msgstr ""
+
+msgctxt "Example command"
+msgid "e.g. systemctl --user start syncthing"
+msgstr ""
+
+msgid "OFF command:"
+msgstr ""
+
+msgctxt "Example command"
+msgid "e.g. systemctl --user stop syncthing"
+msgstr ""
+
+msgid "Status command:"
+msgstr ""
+
+msgctxt "Example command"
+msgid "Optional, e.g. systemctl --user is-active syncthing"
+msgstr ""
+
+msgid "ON and OFF commands make the tile a toggle; only an ON command makes it a button. Commands run with sh, so pipes and && work. A status command tells the tile whether it is on: exit code 0 means on. Without one, the tile remembers the state you last set. Commands that keep running (a server, a program) should be started with something that returns, like systemctl --user start or setsid -f."
+msgstr ""
+
+msgid "Custom tiles' commands run as you, with your permissions. Only use commands you understand and trust."
+msgstr ""
+
+msgid "Networks"
+msgstr ""
+
+msgid "Wi-Fi tile"
+msgstr ""
+
+msgid "Bluetooth tile"
+msgstr ""
+
+msgid "Audio Volume"
+msgstr ""
+
+msgid "Volume slider or mixer"
+msgstr ""
+
+msgid "Brightness and Color"
+msgstr ""
+
+msgid "Brightness sliders"
+msgstr ""
+
+msgid "Media Player"
+msgstr ""
+
+msgid "Tailscale (widget by Sébastien Celles)"
+msgstr ""
+
+msgid "Tailscale tile"
+msgstr ""
+
+msgid "KDE Connect tile"
+msgstr ""
+
+msgid "Disks & Devices"
+msgstr ""
+
+msgid "Removable devices"
+msgstr ""
+
+msgid "Printers"
+msgstr ""
+
+msgid "Print queue"
+msgstr ""
+
+msgid "System tray:"
+msgstr ""
+
+msgid "Turn off the entries that BlackBird HUD's controls replace"
+msgstr ""
+
+msgid "When a control is on in BlackBird HUD, its system tray entry is turned off. Turn off the control, or this option, and the entry comes back. Entries you turned off yourself stay off. Before removing this widget, turn this option off so the entries come back."
+msgstr ""
+
+msgid "Entries BlackBird HUD may turn off:"
+msgstr ""
+
+msgctxt "System tray entry ← the BlackBird HUD control that replaces it"
+msgid "%1 ← %2"
+msgstr ""
+
+msgid "Notifications and Clipboard always stay on: the first shows the notification popups, the second keeps the clipboard history that BlackBird HUD uses too."
+msgstr ""
+
+#, javascript-format
+msgctxt "A percentage, in the header's ring"
+msgid "%1%"
+msgstr ""
+
+#, javascript-format
+msgctxt "@label percent"
+msgid "%1%"
+msgstr ""
+
+msgctxt "@info:status"
+msgid "Unable to read CPU details"
+msgstr ""
+
+msgctxt "@info:status"
+msgid "Unexpected CPU detail format"
+msgstr ""
+
+msgctxt "@label"
+msgid "Details"
+msgstr ""
+
+msgctxt "@label"
+msgid "User"
+msgstr ""
+
+msgctxt "@label"
+msgid "System"
+msgstr ""
+
+msgctxt "@label"
+msgid "Idle"
+msgstr ""
+
+msgctxt "@info:status"
+msgid "Unable to read CPU cores"
+msgstr ""
+
+msgctxt "@label"
+msgid "CPU Cores"
+msgstr ""
+
+msgctxt "@label core count and average usage"
+msgid "%1 cores · avg %2"
+msgstr ""
+
+msgctxt "@info:status"
+msgid "N/A"
+msgstr ""
+
+msgctxt "@label"
+msgid "CPU"
+msgstr ""
+
+msgctxt "@label"
+msgid "CPU Usage"
+msgstr ""
+
+msgctxt "@label"
+msgid "Model"
+msgstr ""
+
+msgctxt "@label"
+msgid "Logical CPUs"
+msgstr ""
+
+msgctxt "@label"
+msgid "Cores"
+msgstr ""
+
+msgctxt "@label"
+msgid "Temperature"
+msgstr ""
+
+msgctxt "@label"
+msgid "Fan"
+msgstr ""
+
+msgctxt "@label storage in terabytes"
+msgid "%1 TB"
+msgstr ""
+
+msgctxt "@label storage in gigabytes"
+msgid "%1 GB"
+msgstr ""
+
+msgctxt "@label storage in megabytes"
+msgid "%1 MB"
+msgstr ""
+
+msgctxt "@label disk megabytes per second"
+msgid "%1 MB/s"
+msgstr ""
+
+msgctxt "@label disk kilobytes per second"
+msgid "%1 KB/s"
+msgstr ""
+
+msgctxt "@label disk bytes per second"
+msgid "%1 B/s"
+msgstr ""
+
+msgctxt "@info:status"
+msgid "Unable to read disk devices"
+msgstr ""
+
+msgctxt "@info:status"
+msgid "Unable to parse disk devices"
+msgstr ""
+
+msgctxt "@label"
+msgid "Physical Disks"
+msgstr ""
+
+msgctxt "@label"
+msgid "Mount Points"
+msgstr ""
+
+msgctxt "@label"
+msgid "R/W per disk"
+msgstr ""
+
+msgctxt "@title:tab"
+msgid "Disks"
+msgstr ""
+
+msgctxt "@title:tab"
+msgid "Mounts"
+msgstr ""
+
+msgctxt "@label disk read indicator"
+msgid "R"
+msgstr ""
+
+msgctxt "@label disk write indicator"
+msgid "W"
+msgstr ""
+
+msgctxt "@label disk used from total"
+msgid "Used %1 from %2"
+msgstr ""
+
+#, javascript-format
+msgctxt "@label disk percent"
+msgid "%1%"
+msgstr ""
+
+msgctxt "@label mount source and disk"
+msgid "%1 on %2"
+msgstr ""
+
+msgctxt "@info:status"
+msgid "No disk data yet"
+msgstr ""
+
+msgid "KStats"
+msgstr ""
+
+msgctxt "@label"
+msgid "Live system stats"
+msgstr ""
+
+msgctxt "@action"
+msgid "Open System Monitor"
+msgstr ""
+
+msgctxt "@title:tab"
+msgid "CPU"
+msgstr ""
+
+msgctxt "@title:tab"
+msgid "RAM"
+msgstr ""
+
+msgctxt "@title:tab"
+msgid "GPU"
+msgstr ""
+
+msgctxt "@title:tab"
+msgid "NET"
+msgstr ""
+
+msgctxt "@title:tab"
+msgid "DISK"
+msgstr ""
+
+msgctxt "@label"
+msgid "All GPUs"
+msgstr ""
+
+msgctxt "@label GPU index"
+msgid "GPU %1"
+msgstr ""
+
+msgctxt "@label"
+msgid "GPU"
+msgstr ""
+
+msgctxt "@label"
+msgid "Graphics processor usage"
+msgstr ""
+
+msgctxt "@label"
+msgid "GPU Memory"
+msgstr ""
+
+msgctxt "@label"
+msgid "Graphics memory used"
+msgstr ""
+
+msgctxt "@label"
+msgid "GPU Temperature"
+msgstr ""
+
+msgctxt "@label"
+msgid "Graphics processor temperature"
+msgstr ""
+
+msgctxt "@info:status"
+msgid "No GPU sensors found"
+msgstr ""
+
+msgctxt "@info:status"
+msgid "Off"
+msgstr ""
+
+msgctxt "@label rate in megabytes per second"
+msgid "%1 MB/s"
+msgstr ""
+
+msgctxt "@label rate in kilobytes per second"
+msgid "%1 KB/s"
+msgstr ""
+
+msgctxt "@label rate in bytes per second"
+msgid "%1 B/s"
+msgstr ""
+
+msgctxt "@label network megabytes per second"
+msgid "%1 MB/s"
+msgstr ""
+
+msgctxt "@label network kilobytes per second"
+msgid "%1 KB/s"
+msgstr ""
+
+msgctxt "@label network bytes per second"
+msgid "%1 B/s"
+msgstr ""
+
+msgctxt "@label wifi interface"
+msgid "Wi-Fi (%1)"
+msgstr ""
+
+msgctxt "@label wired interface"
+msgid "Ethernet (%1)"
+msgstr ""
+
+msgctxt "@label"
+msgid "Wi-Fi"
+msgstr ""
+
+msgctxt "@label"
+msgid "Wired"
+msgstr ""
+
+msgctxt "@label"
+msgid "Upload"
+msgstr ""
+
+msgctxt "@label"
+msgid "Download"
+msgstr ""
+
+msgctxt "@label"
+msgid "Usage History"
+msgstr ""
+
+msgctxt "@label"
+msgid "Public IP"
+msgstr ""
+
+msgctxt "@label"
+msgid "Local IP"
+msgstr ""
+
+msgctxt "@label"
+msgid "Interface"
+msgstr ""
+
+msgctxt "@label"
+msgid "Network"
+msgstr ""
+
+msgctxt "@label"
+msgid "Physical address"
+msgstr ""
+
+msgctxt "@label memory in gigabytes"
+msgid "%1 GB"
+msgstr ""
+
+msgctxt "@label memory in megabytes"
+msgid "%1 MB"
+msgstr ""
+
+msgctxt "@label swap used over total"
+msgid "%1 / %2"
+msgstr ""
+
+msgctxt "@label"
+msgid "RAM"
+msgstr ""
+
+msgctxt "@label"
+msgid "RAM Usage"
+msgstr ""
+
+#, javascript-format
+msgctxt "@label percent value"
+msgid "%1%"
+msgstr ""
+
+msgctxt "@label"
+msgid "Total"
+msgstr ""
+
+msgctxt "@label"
+msgid "Used"
+msgstr ""
+
+msgctxt "@label"
+msgid "Available"
+msgstr ""
+
+msgctxt "@label"
+msgid "Page Cache"
+msgstr ""
+
+msgctxt "@label"
+msgid "App"
+msgstr ""
+
+msgctxt "@label"
+msgid "Kernel"
+msgstr ""
+
+msgctxt "@label"
+msgid "Compressed"
+msgstr ""
+
+msgctxt "@label"
+msgid "Swap"
+msgstr ""
+
+msgctxt "@label"
+msgid "NET"
+msgstr ""
+
+msgctxt "@label"
+msgid "DISK"
+msgstr ""
+
+msgctxt "@label data in gigabytes"
+msgid "%1 GB"
+msgstr ""
+
+msgctxt "@label data in megabytes"
+msgid "%1 MB"
+msgstr ""
+
+msgctxt "@label data in kilobytes"
+msgid "%1 KB"
+msgstr ""
+
+#, javascript-format
+msgctxt "@label cpu percent"
+msgid "%1%"
+msgstr ""
+
+msgctxt "@label application process count and memory"
+msgid "%1 process · %2"
+msgid_plural "%1 processes · %2"
+msgstr[0] ""
+msgstr[1] ""
+
+msgctxt "@label application process count and cpu"
+msgid "%1 process · %2% CPU"
+msgid_plural "%1 processes · %2% CPU"
+msgstr[0] ""
+msgstr[1] ""
+
+msgctxt "@label network upload rate"
+msgid "Upload %1"
+msgstr ""
+
+msgctxt "@label disk write rate"
+msgid "Write %1"
+msgstr ""
+
+msgctxt "@label"
+msgid "Background Services"
+msgstr ""
+
+msgctxt "@label"
+msgid "Top Applications"
+msgstr ""
+
+msgctxt "@info:status"
+msgid "No application data yet"
+msgstr ""
+
+msgctxt "@info:status"
+msgid "Applications view is unsupported on this system"
+msgstr ""
+
+msgid "Quick settings, volume, brightness and media"
+msgstr ""
+
+msgid "Changelog"
+msgstr ""
+
+msgid "Releases"
+msgstr ""
+
+msgid "Home page"
+msgstr ""
+
+msgid "KDE Store"
+msgstr ""
+
+msgid "Issues"
+msgstr ""
+
+msgid "Current issues"
+msgstr ""
+
+msgid "Report a bug"
+msgstr ""
+
+msgid "Request a feature"
+msgstr ""
+
+msgid "Help"
+msgstr ""
+
+msgid "FAQ"
+msgstr ""
+
+msgid "GitHub Discussions"
+msgstr ""
+
+msgid "Send an email"
+msgstr ""
+
+msgid "Donate"
+msgstr ""
+
+msgid "More projects"
+msgstr ""
+
+msgid "Links"
+msgstr ""
+
+msgid "Surfaces"
+msgstr ""
+
+msgid "Content"
+msgstr ""
+
+msgid "Inverse"
+msgstr ""
+
+msgid "Utility"
+msgstr ""
+
+msgid "Custom color-container (color/onColor)"
+msgstr ""
+
+msgid "unknown"
+msgstr ""
+
+msgid "The service (<strong>%1</strong>) is older than the version this page was written for (<strong>%2</strong>). Some features may be missing or not work as intended."
+msgstr ""
+
+msgid "The service (<strong>%1</strong>) is newer than the version this page was written for (<strong>%2</strong>). Some features may be missing or not work as intended."
+msgstr ""
+
+msgid "Automatic theming is paused"
+msgstr ""
+
+msgid "Automatic theming is on"
+msgstr ""
+
+msgid "Resume"
+msgstr ""
+
+msgid "Pause"
+msgstr ""
+
+msgid "Backend is not running. This Plasmoid requires <a href=\"https://github.com/luisbocanegra/kde-material-you-colors\">kde-matugen-colors</a> to be installed and running to work."
+msgstr ""
+
+msgid "Start"
+msgstr ""
+
+msgid "Start && enable Autostart"
+msgstr ""
+
+msgid "Install guide"
+msgstr ""
+
+msgid ""
+"Backend not found in system PATH or ~/.local/bin. If installed somewhere else, make sure to execute outside python environment with -a/-cl argument\n"
+"e.g /tmp/testenv/bin/kde-matugen-colors -cl"
+msgstr ""
+
+msgid "Tap to hide"
+msgstr ""
+
+msgid "Colors source"
+msgstr ""
+
+msgid "Tap to show"
+msgstr ""
+
+msgid "From Wallpaper"
+msgstr ""
+
+msgid "on screen"
+msgstr ""
+
+msgid "This screen"
+msgstr ""
+
+msgid "This widget is on screen %1"
+msgstr ""
+
+msgid "Select color"
+msgstr ""
+
+msgid "Fetch colors"
+msgstr ""
+
+msgid "Manually fetch the colors on the current wallpaper"
+msgstr ""
+
+msgid "Choose source color"
+msgstr ""
+
+msgid "Text colors"
+msgstr ""
+
+msgid "Applies to <strong>Konsole</strong>, <strong>Pywal</strong>, <strong>KSyntaxHighlighting</strong>"
+msgstr ""
+
+msgid "From Wallpaper/color"
+msgstr ""
+
+msgid "Choose custom color"
+msgstr ""
+
+msgid "Apply to Pywal"
+msgstr ""
+
+msgid "Apply to Konsole"
+msgstr ""
+
+msgid "Dark mode"
+msgstr ""
+
+msgid "<strong>Follow color scheme</strong> applies only for Material You color schemes when changed by you or other programs"
+msgstr ""
+
+msgid "Enabled"
+msgstr ""
+
+msgid "Disabled"
+msgstr ""
+
+msgid "Follow color scheme"
+msgstr ""
+
+msgid "Color scheme"
+msgstr ""
+
+msgid "Colorfulness"
+msgstr ""
+
+msgid "Brightness"
+msgstr ""
+
+msgid "Hide advanced settings"
+msgstr ""
+
+msgid "Show advanced settings"
+msgstr ""
+
+msgid "Plasma style"
+msgstr ""
+
+msgid "Dark"
+msgstr ""
+
+msgid "Not set"
+msgstr ""
+
+msgid "Light"
+msgstr ""
+
+msgid "Icon theme"
+msgstr ""
+
+msgid "Titlebar, Toolbar & Window Decorations"
+msgstr ""
+
+msgid "Titlebar opacity"
+msgstr ""
+
+msgid "Requires <strong>Klassy</strong> or <strong>Sierra Breeze Enhanced</strong> window decoration"
+msgstr ""
+
+msgid "Override titlebar opacity"
+msgstr ""
+
+msgid "Toolbar opacity"
+msgstr ""
+
+msgid "Requires <strong>Lightly</strong> Application Style"
+msgstr ""
+
+msgid "Tint Sierra Breeze window decoration buttons"
+msgstr ""
+
+msgid "Tint Klassy window decoration outline"
+msgstr ""
+
+msgid "Tint KDE Rounded Corners desktop effect window outline"
+msgstr ""
+
+msgid "Match Titlebar"
+msgstr ""
+
+msgid "Window class names e.g konsole alacritty kitty"
+msgstr ""
+
+msgid "Match Titlebar and Window color for these themed windows (space separated)"
+msgstr ""
+
+msgid "Run script"
+msgstr ""
+
+msgid "Absolute path of script to be executed on start or wallpaper/dark/light/settings change"
+msgstr ""
+
+msgid "Script"
+msgstr ""
+
+msgid "e.g. %1"
+msgstr ""
+
+msgid "Delay & screenshot options"
+msgstr ""
+
+msgid "Startup delay (seconds)"
+msgstr ""
+
+msgid ""
+"Delay before doing anything\n"
+"Useful for waiting for other utilities that may change themes on boot (default is 0)"
+msgstr ""
+
+msgid "Wallpaper detection delay"
+msgstr ""
+
+msgid ""
+"Main loop delay (in seconds).\n"
+"Useful for decreasing unnecessary detections or save a bit of power (default is 1)"
+msgstr ""
+
+msgid "Screenshot method delay"
+msgstr ""
+
+msgid ""
+"Delay after taking screenshot (in seconds).\n"
+"Useful for live wallpapers that display a constant transition based on time or other circumstances, which would trigger colors generation too often (default is 900)"
+msgstr ""
+
+msgid "Manual color fetch only"
+msgstr ""
+
+msgid "The backend won't fetch the colors in the delay times, instead, it will fetch only when the 'Fetch colors' button is pressed by the user. Useful when using dynamic wallpapers."
+msgstr ""
+
+msgid "Only use screenshot method"
+msgstr ""
+
+msgid ""
+"Forces the backend to take screenshot of the desktop, instead of trying to get the wallpaper from Plasma.\n"
+"This method uses more resources if the time between screenshots is too small!"
+msgstr ""
+
+msgid "Single screenshot mode"
+msgstr ""
+
+msgid "Only extract colors from screenshot after changing wallpaper plugin. This option makes sense for wallpaper plugins that display an animated loop that never stops. Makes the color extraction run only a single time instead of detecting every change."
+msgstr ""
+
+msgid "Frames and outlines"
+msgstr ""
+
+msgid "Contrast"
+msgstr ""
+
+msgid "Values below 15% may produce visually awkward effects with some applications and color schemes."
+msgstr ""
+
+msgid "Spec Version"
+msgstr ""
+
+msgid "Version"
+msgstr ""
+
+msgid "The version of the material color specification to use"
+msgstr ""
+
+msgid "Colors"
+msgstr ""
+
+msgid "About %1"
+msgstr ""
+
+msgid "Widget version: %1"
+msgstr ""
+
+msgid "Service version: %1"
+msgstr ""
+
+msgid "Sound"
+msgstr ""
+
+msgid "No output device"
+msgstr ""
+
+msgid "Unknown device"
+msgstr ""
+
+msgid "Output"
+msgstr ""
+
+msgid "Apps"
+msgstr ""
+
+msgid "No apps are playing sound. Apps appear here with their own volume while they play."
+msgstr ""
+
+msgid "Input"
+msgstr ""
+
+msgid "Muted"
+msgstr ""
+
+msgid "Sound settings"
+msgstr ""
+
+msgid "Off"
+msgstr ""
+
+msgid "No devices connected"
+msgstr ""
+
+msgid "Connected to %1"
+msgstr ""
+
+msgctxt "Number of connected devices"
+msgid "%1 device connected"
+msgid_plural "%1 devices connected"
+msgstr[0] ""
+msgstr[1] ""
+
+msgid "No paired devices"
+msgstr ""
+
+msgid "Bluetooth is off"
+msgstr ""
+
+msgid "Connecting…"
+msgstr ""
+
+msgid "Disconnecting…"
+msgstr ""
+
+#, javascript-format
+msgid "Connected · %1% battery"
+msgstr ""
+
+msgid "Connected"
+msgstr ""
+
+msgid "Not connected"
+msgstr ""
+
+msgid "Disconnect"
+msgstr ""
+
+msgid "Pair device…"
+msgstr ""
+
+msgid "Bluetooth settings"
+msgstr ""
+
+msgctxt "Number of clipboard history entries"
+msgid "%1 item"
+msgid_plural "%1 items"
+msgstr[0] ""
+msgstr[1] ""
+
+msgid "Empty"
+msgstr ""
+
+msgid "Image, %1 × %2"
+msgstr ""
+
+msgctxt "Image dimensions"
+msgid "%1 × %2"
+msgstr ""
+
+msgid "Remove from history"
+msgstr ""
+
+msgid "Nothing copied yet"
+msgstr ""
+
+msgid "Clear history"
+msgstr ""
+
+msgid "Copied %1"
+msgstr ""
+
+msgid "Click a color to copy it"
+msgstr ""
+
+msgid "Copy %1"
+msgstr ""
+
+msgid "No colors picked yet"
+msgstr ""
+
+msgid "Pick a color"
+msgstr ""
+
+msgid "Clear"
+msgstr ""
+
+msgid "On · %1"
+msgstr ""
+
+msgid "Airplane mode is on"
+msgstr ""
+
+msgid "Starting…"
+msgstr ""
+
+msgid "Network name"
+msgstr ""
+
+msgid "Password"
+msgstr ""
+
+msgid "Hide password"
+msgstr ""
+
+msgid "Show password"
+msgstr ""
+
+msgid "Copy password"
+msgstr ""
+
+msgid "Turn the hotspot off to change the name or password."
+msgstr ""
+
+msgid "Most Wi-Fi cards can't be connected to a network and be a hotspot at the same time, so starting it may disconnect this computer from Wi-Fi."
+msgstr ""
+
+msgid "The password needs at least 8 characters."
+msgstr ""
+
+msgid "No connected devices"
+msgstr ""
+
+msgid "Open KDE Connect on your phone, on the same network as this computer"
+msgstr ""
+
+msgid "Open KDE Connect"
+msgstr ""
+
+msgid "Send Files to %1"
+msgstr ""
+
+#, javascript-format
+msgid "%1% charging"
+msgstr ""
+
+#, javascript-format
+msgctxt "Battery charge percentage"
+msgid "%1%"
+msgstr ""
+
+msgid "Ring my phone"
+msgstr ""
+
+msgid "Browse this device"
+msgstr ""
+
+msgid "Send files (or drop them here)"
+msgstr ""
+
+msgid "Send Clipboard"
+msgstr ""
+
+msgid "Remote keyboard"
+msgstr ""
+
+msgid "Type here to type on %1"
+msgstr ""
+
+msgid "Dismiss all"
+msgstr ""
+
+msgid "Reply"
+msgstr ""
+
+msgid "Dismiss"
+msgstr ""
+
+msgctxt "@info:placeholder"
+msgid "Reply to %1…"
+msgstr ""
+
+msgid "Send"
+msgstr ""
+
+msgid "Paused by an app"
+msgstr ""
+
+msgid "Paused until %1"
+msgstr ""
+
+msgid "Paused"
+msgstr ""
+
+msgid "Starts at %1"
+msgstr ""
+
+msgctxt "Colour temperature"
+msgid "On · %1 K"
+msgstr ""
+
+msgctxt "A time tomorrow"
+msgid "%1 tomorrow"
+msgstr ""
+
+msgid "Resume now"
+msgstr ""
+
+msgid "Otherwise it resumes at %1"
+msgstr ""
+
+msgid "Pause for an hour"
+msgstr ""
+
+msgid "Until %1"
+msgstr ""
+
+msgid "Pause until tomorrow morning"
+msgstr ""
+
+msgid "Night colour temperature"
+msgstr ""
+
+msgctxt "Colour temperature in kelvin"
+msgid "%1 K"
+msgstr ""
+
+msgctxt "Night Light colour temperature, the warm end"
+msgid "Warmer"
+msgstr ""
+
+msgctxt "Night Light colour temperature, the cool end"
+msgid "Cooler"
+msgstr ""
+
+msgid "Night Light settings"
+msgstr ""
+
+msgid "Battery and Power"
+msgstr ""
+
+msgid "Power Monitor"
+msgstr ""
+
+msgctxt "Not available"
+msgid "N/A"
+msgstr ""
+
+msgctxt "Watts into the battery"
+msgid "%1 W → battery"
+msgstr ""
+
+msgctxt "Time until the battery is full"
+msgid "full in %1"
+msgstr ""
+
+msgctxt "Watts drawn from the battery"
+msgid "%1 W load"
+msgstr ""
+
+msgctxt "Battery time left"
+msgid "%1 left"
+msgstr ""
+
+msgid "CPU package power"
+msgstr ""
+
+msgid "Platform power"
+msgstr ""
+
+msgid "Battery charge level (%) from /sys/class/power_supply/BAT*/capacity."
+msgstr ""
+
+msgid "Battery temperature (°C) from sysfs / thermal zone."
+msgstr ""
+
+msgid "System power (RAPL PSYS) — whole-platform reading. Note: PSYS scope is firmware-defined and on some Intel CPUs under-reports. Switch source in Configure if it looks off."
+msgstr ""
+
+msgid "CPU package power (RAPL package-0) — CPU + iGPU only, excludes display, RAM, NIC, etc. Whole-system draw is not measurable on this hardware; battery power_now reflects total when discharging."
+msgstr ""
+
+msgid "Power flowing into the battery (charge rate). Wall draw is higher due to system consumption + charger losses."
+msgstr ""
+
+msgid "Battery load. System (RAPL) power is locked to root on this kernel — see Configure for the unlock recipe."
+msgstr ""
+
+msgid "Battery load — total power being delivered from the cells to the system."
+msgstr ""
+
+msgid "Power (W)"
+msgstr ""
+
+msgid "Battery %"
+msgstr ""
+
+msgid "Temp (°C)"
+msgstr ""
+
+msgid "Collecting data… (%1 sample)"
+msgid_plural "Collecting data… (%1 samples)"
+msgstr[0] ""
+msgstr[1] ""
+
+msgctxt "Graph legend"
+msgid "→ battery"
+msgstr ""
+
+msgctxt "Graph legend"
+msgid "load"
+msgstr ""
+
+msgctxt "Graph legend"
+msgid "CPU package"
+msgstr ""
+
+msgctxt "Graph legend"
+msgid "system"
+msgstr ""
+
+msgid "Profile:"
+msgstr ""
+
+msgid "Power Save"
+msgstr ""
+
+msgid "Balanced"
+msgstr ""
+
+msgid "Performance"
+msgstr ""
+
+msgid "Battery Health"
+msgstr ""
+
+msgid "Not installed"
+msgstr ""
+
+msgctxt "This computer's name and Tailscale address"
+msgid "%1 · %2"
+msgstr ""
+
+msgid "Login needed"
+msgstr ""
+
+msgid "Disconnected"
+msgstr ""
+
+msgid "Address copied"
+msgstr ""
+
+msgid "Online"
+msgstr ""
+
+msgid "Offline"
+msgstr ""
+
+msgctxt "Tailscale device: state, address"
+msgid "%1, %2"
+msgstr ""
+
+msgid "Copy the address"
+msgstr ""
+
+msgid "Search devices…"
+msgstr ""
+
+msgid "This device"
+msgstr ""
+
+msgctxt "Number of Tailscale devices"
+msgid "Online (%1)"
+msgstr ""
+
+msgctxt "Number of Tailscale devices"
+msgid "Offline (%1)"
+msgstr ""
+
+msgid "No devices found"
+msgstr ""
+
+msgid "No other devices are online"
+msgstr ""
+
+msgid "No other devices in the tailnet"
+msgstr ""
+
+msgid "Log in to Tailscale"
+msgstr ""
+
+msgid "Tailscale is disconnected"
+msgstr ""
+
+msgid "Tailscale needs you to log in, in the browser."
+msgstr ""
+
+msgid "Connect to see the tailnet's devices."
+msgstr ""
+
+msgid "Open the login page"
+msgstr ""
+
+msgid "Log in"
+msgstr ""
+
+msgctxt "Number of connected VPNs"
+msgid "%1 connected"
+msgid_plural "%1 connected"
+msgstr[0] ""
+msgstr[1] ""
+
+msgid "No VPN set up"
+msgstr ""
+
+msgid "IPv6 isn't going through the VPN"
+msgstr ""
+
+msgid "This VPN only carries IPv4, so websites that use IPv6 can still see your real address (through %1). Turn off IPv6 for your normal connection in the network settings, or use a VPN configuration that includes IPv6, such as WireGuard."
+msgstr ""
+
+msgid "Connect"
+msgstr ""
+
+msgid "VPN connections are added in the network settings, for example by importing a configuration file from your VPN provider."
+msgstr ""
+
+msgid "Add a VPN…"
+msgstr ""
+
+msgid "Weather"
+msgstr ""
+
+msgid "Add a location…"
+msgstr ""
+
+msgid "Looking for networks…"
+msgstr ""
+
+msgid "Open"
+msgstr ""
+
+msgid "Connected · %1"
+msgstr ""
+
+msgid "Saved · %1"
+msgstr ""
+
+msgid "Cancel"
+msgstr ""
+
+msgid "Network settings"
+msgstr ""
+
+msgid "Controls"
+msgstr ""
+
+msgid "Keep Open"
+msgstr ""
+
+msgid "Back"
+msgstr ""
+
+msgctxt "Tab name and its number of unread notifications"
+msgid "%1 (%2)"
+msgstr ""
+
+msgid "Status"
+msgstr ""
+
+msgid "Charging"
+msgstr ""
+
+msgid "Plugged In"
+msgstr ""
+
+msgid "Discharging"
+msgstr ""
+
+msgid "Temperature"
+msgstr ""
+
+msgid "Cycle Count"
+msgstr ""
+
+msgid "Full"
+msgstr ""
+
+msgid "Not charging"
+msgstr ""
+
+msgid "Unknown"
+msgstr ""
+
+msgid "Unmute %1"
+msgstr ""
+
+msgid "Mute %1"
+msgstr ""
+
+msgctxt "App name: what it plays"
+msgid "%1: %2"
+msgstr ""
+
+msgid "Volume of %1"
+msgstr ""
+
+msgid "%1: display settings"
+msgstr ""
+
+msgid "Display settings"
+msgstr ""
+
+msgid "Brightness of %1"
+msgstr ""
+
+msgid "Screen brightness"
+msgstr ""
+
+msgid "Still in use, close any open files first"
+msgstr ""
+
+msgid "Removable device"
+msgstr ""
+
+msgid "Removing…"
+msgstr ""
+
+msgid "Not mounted"
+msgstr ""
+
+msgctxt "Free space on a drive, e.g. 12 GiB free of 32 GiB"
+msgid "%1 free of %2"
+msgstr ""
+
+msgid "Safely remove"
+msgstr ""
+
+msgid "Previous track"
+msgstr ""
+
+msgid "Play"
+msgstr ""
+
+msgid "Next track"
+msgstr ""
+
+msgid "Printing"
+msgstr ""
+
+msgid "Untitled document"
+msgstr ""
+
+msgctxt "Print job state on printer"
+msgid "%1 · %2"
+msgstr ""
+
+msgid "Cancel print job"
+msgstr ""
+
+msgid "Unmute"
+msgstr ""
+
+msgid "Mute"
+msgstr ""
+
+msgid "Volume"
+msgstr ""
+
+msgid "Sound devices and apps"
+msgstr ""
+
+msgctxt "Notification was added less than a minute ago, keep short"
+msgid "Just now"
+msgstr ""
+
+msgctxt "Notification was added minutes ago, keep short"
+msgid "%1 min ago"
+msgid_plural "%1 min ago"
+msgstr[0] ""
+msgstr[1] ""
+
+#, javascript-format
+msgctxt "Job is paused"
+msgid "Paused · %1%"
+msgstr ""
+
+msgctxt "Bytes per second"
+msgid "%1/s"
+msgstr ""
+
+#, javascript-format
+msgctxt "Job progress"
+msgid "%1%"
+msgstr ""
+
+msgid "Notification settings"
+msgstr ""
+
+msgid "Close"
+msgstr ""
+
+msgid "Open %1"
+msgstr ""
+
+msgctxt "Resume a paused job"
+msgid "Resume"
+msgstr ""
+
+msgctxt "Pause a running job"
+msgid "Pause"
+msgstr ""
+
+msgctxt "Cancel a running job"
+msgid "Cancel"
+msgstr ""
+
+msgctxt "Open where a finished job put its files"
+msgid "Open"
+msgstr ""
+
+msgid "Clear all"
+msgstr ""
+
+msgid "No notifications"
+msgstr ""
+
+msgctxt "App name and how many notifications it has"
+msgid "%2 · %1 notification"
+msgid_plural "%2 · %1 notifications"
+msgstr[0] ""
+msgstr[1] ""
+
+msgid "Show fewer"
+msgstr ""
+
+msgid "Show %1 more"
+msgid_plural "Show %1 more"
+msgstr[0] ""
+msgstr[1] ""
+
+msgid "Close all from %1"
+msgstr ""
+
+msgid "Tailscale isn't responding"
+msgstr ""
+
+msgid "Tailscale couldn't change the connection"
+msgstr ""
+
+msgid "More options"
+msgstr ""
+
+msgid "On"
+msgstr ""
+
+msgctxt "Number of connected devices"
+msgid "%1 connected"
+msgid_plural "%1 connected"
+msgstr[0] ""
+msgstr[1] ""
+
+msgid "Bluetooth devices"
+msgstr ""
+
+msgid "Picked colors"
+msgstr ""
+
+msgid "Custom"
+msgstr ""
+
+msgid "Not set up"
+msgstr ""
+
+msgid "Running…"
+msgstr ""
+
+msgctxt "A custom tile that runs a command when clicked"
+msgid "Run"
+msgstr ""
+
+msgid "Edit this tile"
+msgstr ""
+
+msgctxt "Short for Do Not Disturb"
+msgid "DND"
+msgstr ""
+
+msgid "Network name and password"
+msgstr ""
+
+msgctxt "Device name · battery percentage"
+msgid "%1 · %2%"
+msgstr ""
+
+msgid "Sleep blocked"
+msgstr ""
+
+msgid "BlackBird HUD is keeping the computer awake"
+msgstr ""
+
+msgid "Automatic theming"
+msgstr ""
+
+msgid "KDE Matugen Colors settings"
+msgstr ""
+
+msgid "Audio devices"
+msgstr ""
+
+msgctxt "Night Light is paused until a time"
+msgid "Paused until %1"
+msgstr ""
+
+msgctxt "Night Light starts at a time"
+msgid "From %1"
+msgstr ""
+
+msgid "Pause, temperature and more"
+msgstr ""
+
+msgid "Battery and power graph"
+msgstr ""
+
+msgid "Select a region"
+msgstr ""
+
+msgid "More capture modes"
+msgstr ""
+
+msgid "Region"
+msgstr ""
+
+msgid "Full screen"
+msgstr ""
+
+msgid "Active window"
+msgstr ""
+
+msgid "Record a region"
+msgstr ""
+
+msgid "Record the screen"
+msgstr ""
+
+msgid "Open Spectacle"
+msgstr ""
+
+msgctxt "Number of Tailscale devices online"
+msgid "%1 device online"
+msgid_plural "%1 devices online"
+msgstr[0] ""
+msgstr[1] ""
+
+msgid "Tailnet devices"
+msgstr ""
+
+msgid "VPN connections"
+msgstr ""
+
+msgid "Airplane mode"
+msgstr ""
+
+msgid "Hardware switch off"
+msgstr ""
+
+msgid "Wi-Fi networks"
+msgstr ""
+
+msgid "GPU usage"
+msgstr ""
+
+msgid "CPU usage"
+msgstr ""
+
+msgctxt "Video memory in use, e.g. 4.1 GiB of 16.0 GiB"
+msgid "VRAM %1 of %2"
+msgstr ""
+
+msgctxt "Memory in use, e.g. 9.3 GiB of 31.2 GiB"
+msgid "RAM %1 of %2"
+msgstr ""
+
+#, javascript-format
+msgctxt "CPU usage, e.g. CPU 12%"
+msgid "CPU %1%"
+msgstr ""
+
+msgctxt "Memory in use, e.g. RAM 9.3 GiB of 31.2 GiB"
+msgid "RAM %1 of %2"
+msgstr ""
+
+#, javascript-format
+msgctxt "GPU usage, e.g. GPU 5%"
+msgid "GPU %1%"
+msgstr ""
+
+msgctxt "Video memory in use, e.g. VRAM 1.2 GiB of 8.0 GiB"
+msgid "VRAM %1 of %2"
+msgstr ""
+
+msgid "Users settings"
+msgstr ""
+
+msgid "Hourly and 7-day forecast"
+msgstr ""

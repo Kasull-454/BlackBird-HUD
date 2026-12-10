@@ -1,0 +1,20 @@
+{
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "Omar Cavaleri"
+            }
+        ],
+        "Category": "System Information",
+        "Description": "Quick settings, your own tabs of widgets, notifications and KDE Matugen styling in one popup, drawn entirely with your Plasma style",
+        "Description[it]": "Impostazioni rapide, schede personalizzate di widget, notifiche e stile KDE Matugen in un unico popup, disegnato interamente con il tuo stile Plasma",
+        "Icon": "emblem-system-symbolic",
+        "Id": "org.moissanite.blackbird.hud",
+        "License": "GPL-3.0-or-later",
+        "Name": "BlackBird HUD",
+        "Version": "0.1.0"
+    },
+    "KPackageStructure": "Plasma/Applet",
+    "X-Plasma-API-Minimum-Version": "6.0",
+    "X-Plasma-ContainmentType": "CustomEmbedded"
+}
